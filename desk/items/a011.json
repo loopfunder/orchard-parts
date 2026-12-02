@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Curved cylindrical rain hood joined cleanly over a bevelled four-legged steel cabinet."
-    },
-    "slot_box": {
-      "min": [
-        16.65,
-        0.068,
-        2.25
-      ],
-      "max": [
-        17.55,
-        1.45,
-        3.05
-      ]
     },
     "preview": "thumbs/slot-a011.svg",
     "needs": [

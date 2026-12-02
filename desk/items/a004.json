@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Compact lathe-turned cast-iron assembly with clean radial bolt and nozzle details."
-    },
-    "slot_box": {
-      "min": [
-        18.35,
-        0.068,
-        2.25
-      ],
-      "max": [
-        19.15,
-        1.02,
-        2.77
-      ]
     },
     "preview": "thumbs/slot-a004.svg",
     "needs": [

@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 30,
       "model": "standard",
-      "label": "standard effort",
       "why": "Coordinates bullnose masonry steps, scrolled stone cheek walls, and sloped tubular wrought-iron railings."
-    },
-    "slot_box": {
-      "min": [
-        0.08,
-        0.068,
-        0.0225
-      ],
-      "max": [
-        1.92,
-        1.62,
-        1.65
-      ]
     },
     "preview": "shots/parts/a026.jpg",
     "needs": [

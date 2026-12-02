@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 30,
       "model": "standard",
-      "label": "standard effort",
       "why": "Coordinates carved stone mouldings, curved arch voussoirs, and recessed divided sash joinery."
-    },
-    "slot_box": {
-      "min": [
-        2.55,
-        3.85,
-        0.0225
-      ],
-      "max": [
-        4.35,
-        6.45,
-        0.34
-      ]
     },
     "preview": "shots/parts/a002.jpg",
     "needs": [

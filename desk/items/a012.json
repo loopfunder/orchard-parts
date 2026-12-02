@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Repeated dressed-stone kerb blocks with bullnose bevels and recessed joint seams."
-    },
-    "slot_box": {
-      "min": [
-        6.2,
-        -0.085,
-        3.402
-      ],
-      "max": [
-        13.8,
-        0.14,
-        3.68
-      ]
     },
     "preview": "thumbs/slot-a012.svg",
     "needs": [

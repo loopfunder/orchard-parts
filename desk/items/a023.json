@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 30,
       "model": "standard",
-      "label": "standard effort",
       "why": "Detailed recessed double door leaves with bevelled stiles, curved pulls, and brass hardware."
-    },
-    "slot_box": {
-      "min": [
-        7.2,
-        0.068,
-        0.0225
-      ],
-      "max": [
-        9,
-        2.65,
-        0.38
-      ]
     },
     "preview": "thumbs/slot-a023.svg",
     "needs": [

@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Clean swept tubular steel hoops mounted on bolted sidewalk flange plates."
-    },
-    "slot_box": {
-      "min": [
-        13.2,
-        0.068,
-        2.45
-      ],
-      "max": [
-        15.2,
-        1.05,
-        3.05
-      ]
     },
     "preview": "thumbs/slot-a009.svg",
     "needs": [

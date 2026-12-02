@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Symmetric turned cast-iron profile repeated cleanly across two kerb bases with bevelled fluting."
-    },
-    "slot_box": {
-      "min": [
-        18.2,
-        0.068,
-        2.775
-      ],
-      "max": [
-        20,
-        1.15,
-        3.25
-      ]
     },
     "preview": "shots/parts/a001.jpg",
     "needs": [

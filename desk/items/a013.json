@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Arrayed chamfered dentil blocks seated beneath a swept curved bed moulding profile."
-    },
-    "slot_box": {
-      "min": [
-        0.2,
-        15.6,
-        0.0225
-      ],
-      "max": [
-        20.14,
-        16.02,
-        0.34
-      ]
     },
     "preview": "thumbs/slot-a013.svg",
     "needs": [

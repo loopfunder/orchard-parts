@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Low-profile pitched steel leaves with tubular barrel hinges, lift rings, and bevelled frame."
-    },
-    "slot_box": {
-      "min": [
-        1.96,
-        0.068,
-        0.45
-      ],
-      "max": [
-        3.66,
-        0.28,
-        1.85
-      ]
     },
     "preview": "thumbs/slot-a014.svg",
     "needs": [

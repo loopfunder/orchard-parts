@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 30,
       "model": "standard",
-      "label": "standard effort",
       "why": "Coordinates turned cast-iron pilasters, panelled bulkhead mouldings, and slender transom bars."
-    },
-    "slot_box": {
-      "min": [
-        2.95,
-        0.068,
-        0.0225
-      ],
-      "max": [
-        6.25,
-        3.34,
-        0.42
-      ]
     },
     "preview": "thumbs/slot-a020.svg",
     "needs": [

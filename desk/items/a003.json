@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 55,
       "model": "heavy",
-      "label": "heavy effort",
       "why": "Dense open ironwork combining repetitive chamfered grating, curved underside braces, and turned picket balusters."
-    },
-    "slot_box": {
-      "min": [
-        13.62,
-        3.35,
-        0.0225
-      ],
-      "max": [
-        17.52,
-        5.2,
-        1.12
-      ]
     },
     "preview": "shots/parts/a003.jpg",
     "needs": [

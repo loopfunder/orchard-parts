@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 30,
       "model": "standard",
-      "label": "standard effort",
       "why": "Coordinates curved voussoir relief moulding with deep sash joinery."
-    },
-    "slot_box": {
-      "min": [
-        2.55,
-        10.05,
-        0.0225
-      ],
-      "max": [
-        4.35,
-        12.65,
-        0.34
-      ]
     },
     "preview": "thumbs/slot-a017.svg",
     "needs": [

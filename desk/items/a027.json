@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 55,
       "model": "heavy",
-      "label": "heavy effort",
       "why": "Complex multi-gore draped cloth slope, scalloped valance trim, and articulated forged side hardware."
-    },
-    "slot_box": {
-      "min": [
-        9.25,
-        2.55,
-        0.0225
-      ],
-      "max": [
-        13.29,
-        3.65,
-        1.48
-      ]
     },
     "preview": "thumbs/slot-a027.svg",
     "needs": [

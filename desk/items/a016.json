@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 30,
       "model": "standard",
-      "label": "standard effort",
       "why": "Detailed carved masonry arch, bevelled reveals, and recessed muntin grid at second-storey height."
-    },
-    "slot_box": {
-      "min": [
-        2.55,
-        6.95,
-        0.0225
-      ],
-      "max": [
-        4.35,
-        9.55,
-        0.34
-      ]
     },
     "preview": "thumbs/slot-a016.svg",
     "needs": [

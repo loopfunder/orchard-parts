@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 55,
       "model": "heavy",
-      "label": "heavy effort",
       "why": "Full ironwork balcony deck with stair opening header, curved brackets, and decorative balustrade."
-    },
-    "slot_box": {
-      "min": [
-        8,
-        6.75,
-        0.0225
-      ],
-      "max": [
-        11.9,
-        8.5,
-        1.12
-      ]
     },
     "preview": "thumbs/slot-a029.svg",
     "needs": [

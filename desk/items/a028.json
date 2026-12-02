@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 55,
       "model": "heavy",
-      "label": "heavy effort",
       "why": "Dense open ironwork with curved underside wall braces, turned finials, and collared vertical pickets."
-    },
-    "slot_box": {
-      "min": [
-        8,
-        3.66,
-        0.0225
-      ],
-      "max": [
-        11.9,
-        5.4,
-        1.12
-      ]
     },
     "preview": "thumbs/slot-a028.svg",
     "needs": [

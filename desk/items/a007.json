@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Curved cast-iron side frames mirrored cleanly across contoured timber slats."
-    },
-    "slot_box": {
-      "min": [
-        7.6,
-        0.068,
-        2.25
-      ],
-      "max": [
-        9.8,
-        0.98,
-        3.05
-      ]
     },
     "preview": "thumbs/slot-a007.svg",
     "needs": [

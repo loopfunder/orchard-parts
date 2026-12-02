@@ -64,20 +64,7 @@
     "effort": {
       "minutes": 15,
       "model": "light",
-      "label": "light effort",
       "why": "Compact forged-iron scroll curves paired with a suspended bevelled signboard."
-    },
-    "slot_box": {
-      "min": [
-        6.4,
-        2.55,
-        0.0225
-      ],
-      "max": [
-        7.1,
-        3.55,
-        0.98
-      ]
     },
     "preview": "thumbs/slot-a006.svg",
     "needs": [

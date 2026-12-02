@@ -36,8 +36,8 @@ describe('Thirty tickets contract (desk/items/a001..a030)', () => {
       assert.ok(typeof item.detail.summary === 'string' && item.detail.summary.length >= 60);
       assert.ok(['starter', 'standard', 'showcase'].includes(item.detail.tier));
       assert.ok(Number.isInteger(item.detail.effort?.minutes) && item.detail.effort.minutes > 0);
-      assert.ok(['light effort', 'standard effort', 'heavy effort'].includes(item.detail.effort?.label));
-      assert.ok(item.detail.slot_box?.min?.length === 3 && item.detail.slot_box?.max?.length === 3);
+      assert.ok(['light', 'standard', 'heavy'].includes(item.detail.effort?.model));
+      assert.ok(item.spec.envelope?.min?.length === 3 && item.spec.envelope?.max?.length === 3);
       assert.ok(typeof item.detail.preview === 'string' && item.detail.preview.length > 0);
       assert.ok(Array.isArray(item.detail.needs) && item.detail.needs.some((n) => /Blender 4 or newer/i.test(n)));
 

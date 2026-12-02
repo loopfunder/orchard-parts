@@ -33,20 +33,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Symmetric turned cast-iron profile repeated cleanly across two kerb bases with bevelled fluting."
-        },
-        "slot_box": {
-          "min": [
-            18.2,
-            0.068,
-            2.775
-          ],
-          "max": [
-            20,
-            1.15,
-            3.25
-          ]
         },
         "preview": "shots/parts/a001.jpg",
         "needs": [
@@ -171,20 +158,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Coordinates carved stone mouldings, curved arch voussoirs, and recessed divided sash joinery."
-        },
-        "slot_box": {
-          "min": [
-            2.55,
-            3.85,
-            0.0225
-          ],
-          "max": [
-            4.35,
-            6.45,
-            0.34
-          ]
         },
         "preview": "shots/parts/a002.jpg",
         "needs": [
@@ -309,20 +283,7 @@
         "effort": {
           "minutes": 55,
           "model": "heavy",
-          "label": "heavy effort",
           "why": "Dense open ironwork combining repetitive chamfered grating, curved underside braces, and turned picket balusters."
-        },
-        "slot_box": {
-          "min": [
-            13.62,
-            3.35,
-            0.0225
-          ],
-          "max": [
-            17.52,
-            5.2,
-            1.12
-          ]
         },
         "preview": "shots/parts/a003.jpg",
         "needs": [
@@ -447,20 +408,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Compact lathe-turned cast-iron assembly with clean radial bolt and nozzle details."
-        },
-        "slot_box": {
-          "min": [
-            18.35,
-            0.068,
-            2.25
-          ],
-          "max": [
-            19.15,
-            1.02,
-            2.77
-          ]
         },
         "preview": "thumbs/slot-a004.svg",
         "needs": [
@@ -541,20 +489,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Focused stone moulding profile with bevelled wash slope and paired scrolled corbels."
-        },
-        "slot_box": {
-          "min": [
-            6.05,
-            6.95,
-            0.0225
-          ],
-          "max": [
-            7.65,
-            7.55,
-            0.3
-          ]
         },
         "preview": "thumbs/slot-a005.svg",
         "needs": [
@@ -635,20 +570,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Compact forged-iron scroll curves paired with a suspended bevelled signboard."
-        },
-        "slot_box": {
-          "min": [
-            6.4,
-            2.55,
-            0.0225
-          ],
-          "max": [
-            7.1,
-            3.55,
-            0.98
-          ]
         },
         "preview": "thumbs/slot-a006.svg",
         "needs": [
@@ -729,20 +651,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Curved cast-iron side frames mirrored cleanly across contoured timber slats."
-        },
-        "slot_box": {
-          "min": [
-            7.6,
-            0.068,
-            2.25
-          ],
-          "max": [
-            9.8,
-            0.98,
-            3.05
-          ]
         },
         "preview": "thumbs/slot-a007.svg",
         "needs": [
@@ -823,20 +732,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Compact branching cast-metal pipe fittings with turned threaded brass couplings."
-        },
-        "slot_box": {
-          "min": [
-            19.2,
-            0.35,
-            0.0225
-          ],
-          "max": [
-            20,
-            1.12,
-            0.44
-          ]
         },
         "preview": "thumbs/slot-a008.svg",
         "needs": [
@@ -917,20 +813,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Clean swept tubular steel hoops mounted on bolted sidewalk flange plates."
-        },
-        "slot_box": {
-          "min": [
-            13.2,
-            0.068,
-            2.45
-          ],
-          "max": [
-            15.2,
-            1.05,
-            3.05
-          ]
         },
         "preview": "thumbs/slot-a009.svg",
         "needs": [
@@ -1011,20 +894,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Radial cast-iron lattice with bevelled slot edges and low corner guard hoops."
-        },
-        "slot_box": {
-          "min": [
-            4.5,
-            0.068,
-            1.75
-          ],
-          "max": [
-            6.3,
-            0.42,
-            3.35
-          ]
         },
         "preview": "thumbs/slot-a010.svg",
         "needs": [
@@ -1105,20 +975,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Curved cylindrical rain hood joined cleanly over a bevelled four-legged steel cabinet."
-        },
-        "slot_box": {
-          "min": [
-            16.65,
-            0.068,
-            2.25
-          ],
-          "max": [
-            17.55,
-            1.45,
-            3.05
-          ]
         },
         "preview": "thumbs/slot-a011.svg",
         "needs": [
@@ -1199,20 +1056,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Repeated dressed-stone kerb blocks with bullnose bevels and recessed joint seams."
-        },
-        "slot_box": {
-          "min": [
-            6.2,
-            -0.085,
-            3.402
-          ],
-          "max": [
-            13.8,
-            0.14,
-            3.68
-          ]
         },
         "preview": "thumbs/slot-a012.svg",
         "needs": [
@@ -1293,20 +1137,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Arrayed chamfered dentil blocks seated beneath a swept curved bed moulding profile."
-        },
-        "slot_box": {
-          "min": [
-            0.2,
-            15.6,
-            0.0225
-          ],
-          "max": [
-            20.14,
-            16.02,
-            0.34
-          ]
         },
         "preview": "thumbs/slot-a013.svg",
         "needs": [
@@ -1387,20 +1218,7 @@
         "effort": {
           "minutes": 15,
           "model": "light",
-          "label": "light effort",
           "why": "Low-profile pitched steel leaves with tubular barrel hinges, lift rings, and bevelled frame."
-        },
-        "slot_box": {
-          "min": [
-            1.96,
-            0.068,
-            0.45
-          ],
-          "max": [
-            3.66,
-            0.28,
-            1.85
-          ]
         },
         "preview": "thumbs/slot-a014.svg",
         "needs": [
@@ -1481,20 +1299,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Combines tapered fluted column turning, smooth curved overhead crook, and multi-part lantern."
-        },
-        "slot_box": {
-          "min": [
-            11.15,
-            0.068,
-            2.15
-          ],
-          "max": [
-            12.45,
-            5.1,
-            3.38
-          ]
         },
         "preview": "thumbs/slot-a015.svg",
         "needs": [
@@ -1575,20 +1380,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Detailed carved masonry arch, bevelled reveals, and recessed muntin grid at second-storey height."
-        },
-        "slot_box": {
-          "min": [
-            2.55,
-            6.95,
-            0.0225
-          ],
-          "max": [
-            4.35,
-            9.55,
-            0.34
-          ]
         },
         "preview": "thumbs/slot-a016.svg",
         "needs": [
@@ -1669,20 +1461,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Coordinates curved voussoir relief moulding with deep sash joinery."
-        },
-        "slot_box": {
-          "min": [
-            2.55,
-            10.05,
-            0.0225
-          ],
-          "max": [
-            4.35,
-            12.65,
-            0.34
-          ]
         },
         "preview": "thumbs/slot-a017.svg",
         "needs": [
@@ -1763,20 +1542,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Pedimented top-floor stone cap with moulded raking cornice and scrolled side consoles."
-        },
-        "slot_box": {
-          "min": [
-            2.55,
-            13.15,
-            0.0225
-          ],
-          "max": [
-            4.35,
-            15.55,
-            0.36
-          ]
         },
         "preview": "thumbs/slot-a018.svg",
         "needs": [
@@ -1857,20 +1623,7 @@
         "effort": {
           "minutes": 55,
           "model": "heavy",
-          "label": "heavy effort",
           "why": "Full-width architectural cornice combining continuous curved profiles with repeated sculpted scroll brackets."
-        },
-        "slot_box": {
-          "min": [
-            0.15,
-            16.05,
-            0.0225
-          ],
-          "max": [
-            20.19,
-            16.78,
-            0.68
-          ]
         },
         "preview": "thumbs/slot-a019.svg",
         "needs": [
@@ -1951,20 +1704,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Coordinates turned cast-iron pilasters, panelled bulkhead mouldings, and slender transom bars."
-        },
-        "slot_box": {
-          "min": [
-            2.95,
-            0.068,
-            0.0225
-          ],
-          "max": [
-            6.25,
-            3.34,
-            0.42
-          ]
         },
         "preview": "thumbs/slot-a020.svg",
         "needs": [
@@ -2045,20 +1785,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Balances wide vitrine glazing with turned cast-iron piers and bevelled bulkhead panelling."
-        },
-        "slot_box": {
-          "min": [
-            9.4,
-            0.068,
-            0.0225
-          ],
-          "max": [
-            13.15,
-            2.54,
-            0.42
-          ]
         },
         "preview": "thumbs/slot-a021.svg",
         "needs": [
@@ -2139,20 +1866,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Corner shopfront proportions tying cast-iron column capitals into the Delancey return pier."
-        },
-        "slot_box": {
-          "min": [
-            15.7,
-            0.068,
-            0.0225
-          ],
-          "max": [
-            19.1,
-            3.34,
-            0.42
-          ]
         },
         "preview": "thumbs/slot-a022.svg",
         "needs": [
@@ -2233,20 +1947,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Detailed recessed double door leaves with bevelled stiles, curved pulls, and brass hardware."
-        },
-        "slot_box": {
-          "min": [
-            7.2,
-            0.068,
-            0.0225
-          ],
-          "max": [
-            9,
-            2.65,
-            0.38
-          ]
         },
         "preview": "thumbs/slot-a023.svg",
         "needs": [
@@ -2327,20 +2028,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Curved radiating fanlight muntins and moulded transom cornice bar."
-        },
-        "slot_box": {
-          "min": [
-            7.2,
-            2.66,
-            0.0225
-          ],
-          "max": [
-            9,
-            3.46,
-            0.32
-          ]
         },
         "preview": "thumbs/slot-a024.svg",
         "needs": [
@@ -2421,20 +2109,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Rhythmic turned-finial iron picket array with circular scroll rings over dressed stone coping."
-        },
-        "slot_box": {
-          "min": [
-            13.15,
-            0.068,
-            0.04
-          ],
-          "max": [
-            15.45,
-            1.18,
-            1.12
-          ]
         },
         "preview": "thumbs/slot-a025.svg",
         "needs": [
@@ -2515,20 +2190,7 @@
         "effort": {
           "minutes": 30,
           "model": "standard",
-          "label": "standard effort",
           "why": "Coordinates bullnose masonry steps, scrolled stone cheek walls, and sloped tubular wrought-iron railings."
-        },
-        "slot_box": {
-          "min": [
-            0.08,
-            0.068,
-            0.0225
-          ],
-          "max": [
-            1.92,
-            1.62,
-            1.65
-          ]
         },
         "preview": "shots/parts/a026.jpg",
         "needs": [
@@ -2653,20 +2315,7 @@
         "effort": {
           "minutes": 55,
           "model": "heavy",
-          "label": "heavy effort",
           "why": "Complex multi-gore draped cloth slope, scalloped valance trim, and articulated forged side hardware."
-        },
-        "slot_box": {
-          "min": [
-            9.25,
-            2.55,
-            0.0225
-          ],
-          "max": [
-            13.29,
-            3.65,
-            1.48
-          ]
         },
         "preview": "thumbs/slot-a027.svg",
         "needs": [
@@ -2747,20 +2396,7 @@
         "effort": {
           "minutes": 55,
           "model": "heavy",
-          "label": "heavy effort",
           "why": "Dense open ironwork with curved underside wall braces, turned finials, and collared vertical pickets."
-        },
-        "slot_box": {
-          "min": [
-            8,
-            3.66,
-            0.0225
-          ],
-          "max": [
-            11.9,
-            5.4,
-            1.12
-          ]
         },
         "preview": "thumbs/slot-a028.svg",
         "needs": [
@@ -2841,20 +2477,7 @@
         "effort": {
           "minutes": 55,
           "model": "heavy",
-          "label": "heavy effort",
           "why": "Full ironwork balcony deck with stair opening header, curved brackets, and decorative balustrade."
-        },
-        "slot_box": {
-          "min": [
-            8,
-            6.75,
-            0.0225
-          ],
-          "max": [
-            11.9,
-            8.5,
-            1.12
-          ]
         },
         "preview": "thumbs/slot-a029.svg",
         "needs": [
@@ -2935,20 +2558,7 @@
         "effort": {
           "minutes": 55,
           "model": "heavy",
-          "label": "heavy effort",
           "why": "Sloped flanged stringers, evenly pitched perforated treads, and angled tubular handrail stanchions."
-        },
-        "slot_box": {
-          "min": [
-            13.9,
-            5.21,
-            0.12
-          ],
-          "max": [
-            17.2,
-            8.4,
-            1.08
-          ]
         },
         "preview": "thumbs/slot-a030.svg",
         "needs": [
