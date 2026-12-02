@@ -4,7 +4,7 @@
   "desk_bot_id": 363262555,
   "capability_rung": 1,
   "licence": "Apache-2.0 (code), CC0-1.0 or CC-BY-4.0 (parts)",
-  "note": "sandbox.image carries an all-zero unpinned placeholder digest; run .github/workflows/sandbox-image.yml after repository creation and pin the published digest before enabling desk-check in production.",
+  "note": "Rung 1 text-bundle project verified in the digest-pinned orchard-parts-sandbox container.",
   "slots": [
     {
       "pattern": "^parts/(?<item>a(?:00[1-9]|0[1-2][0-9]|030))/(?<rel>.+)$",
@@ -16,7 +16,7 @@
     }
   ],
   "sandbox": {
-    "image": "ghcr.io/loopfunder/orchard-parts-sandbox:v1-unpinned-placeholder@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "image": "ghcr.io/loopfunder/orchard-parts-sandbox:v1@sha256:49aee3cc761f728212e2ed54de52853ceebc8d0bf24438d35732a4ff7fbf7aa1",
     "stage": "street-part",
     "timeout_seconds": 20,
     "memory_mb": 512,

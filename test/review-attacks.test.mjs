@@ -165,10 +165,11 @@ describe('Must-fix 3: drop KHR_mesh_quantization & verify 1 mm checker-vs-page-l
 });
 
 describe('Must-fix 4 & 7: sandbox-image workflow, honest placeholder digest, and accurate SECURITY.md', () => {
-  it('includes sandbox-image.yml and an explicit unpinned placeholder digest in desk/project.json', () => {
+  it('includes sandbox-image.yml and a pinned non-zero sandbox image digest in desk/project.json', () => {
     assert.equal(existsSync(join(ROOT, '.github/workflows/sandbox-image.yml')), true);
     const project = JSON.parse(readFileSync(join(ROOT, 'desk/project.json'), 'utf8'));
-    assert.match(project.sandbox.image, /placeholder@sha256:0{64}$/);
+    assert.match(project.sandbox.image, /^ghcr\.io\/loopfunder\/orchard-parts-sandbox:v1@sha256:[0-9a-f]{64}$/);
+    assert.doesNotMatch(project.sandbox.image, /@sha256:0{64}$/);
     const dockerfile = readFileSync(join(ROOT, 'Dockerfile.sandbox'), 'utf8');
     const debianDigest = dockerfile.match(/@sha256:([0-9a-f]{64})/)?.[1];
     assert.notEqual(project.sandbox.image.split('@sha256:')[1], debianDigest);
