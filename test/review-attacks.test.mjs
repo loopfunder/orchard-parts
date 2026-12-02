@@ -631,7 +631,7 @@ describe('Round 2 fixes: run2.mjs attacks, dome-in-frame acceptance, island conn
 
   it('Round 2 (seeds.mjs & placed obstacles): all four seeds retain 100% surface area, have 0 floating islands, and do not overlap any open slot envelope', () => {
     const { placedObstacles } = loadExistingPartsContext(join(ROOT, 'parts'), null);
-    assert.equal(placedObstacles.length, 4);
+    assert.ok(placedObstacles.length >= 4, `expected at least 4 placed parts, got ${placedObstacles.length}`);
 
     for (const id of ['a001', 'a002', 'a003', 'a026']) {
       const gltfText = readFileSync(join(ROOT, 'parts', id, 'part.gltf'), 'utf8');

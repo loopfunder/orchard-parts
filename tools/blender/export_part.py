@@ -49,7 +49,7 @@ def make_pbr_material(name: str, base_color, metallic: float = 0.0, roughness: f
     bsdf = mat.node_tree.nodes.get("Principled BSDF")
     if bsdf is None:
         bsdf = mat.node_tree.nodes.new("ShaderNodeBsdfPrincipled")
-    bsdf.inputs["Base Color"].default_value = (*base_color, 1.0)
+    bsdf.inputs["Base Color"].default_value = (*base_color[:3], base_color[3] if len(base_color) > 3 else 1.0)
     bsdf.inputs["Metallic"].default_value = float(metallic)
     bsdf.inputs["Roughness"].default_value = float(roughness)
     return mat

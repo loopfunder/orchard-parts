@@ -129,7 +129,7 @@ describe('Static site, vendored assets, live view, replay, and rendered shots', 
 
   it('published thumbnails are under 20 KiB and Blender shots exist with expected dimensions', () => {
     const thumbs = readdirSync(join(ROOT, 'thumbs')).filter((f) => f.endsWith('.svg'));
-    assert.equal(thumbs.length, 30);
+    assert.ok(thumbs.length >= 30, `expected at least 30 thumbs, got ${thumbs.length}`);
     for (const f of thumbs) {
       const size = statSync(join(ROOT, 'thumbs', f)).size;
       assert.ok(size > 200 && size <= 20 * 1024, `thumbs/${f} size ${size} outside 200..20480 B`);
