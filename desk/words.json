@@ -1,0 +1,11 @@
+{
+  "slug": "orchard-parts",
+  "title": "Orchard Street Parts",
+  "summary": "A shared 3D street model of 103 Orchard Street where contributors model architectural and street elements in Blender and submit self-contained embedded glTF 2.0 text bundles. Every accepted part passes a deterministic geometry check and appears in the walkable street with the maker's handle on its plate.",
+  "item_one": "street part slot",
+  "item_many": "street part slots",
+  "built_one": "street part",
+  "built_many": "street parts",
+  "whole_name": "Orchard Street",
+  "site_label": "Walk Orchard Street"
+}

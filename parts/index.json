@@ -1,0 +1,3017 @@
+{
+  "version": 1,
+  "slug": "orchard-parts",
+  "capability_rung": 1,
+  "building": {
+    "name": "103 Orchard Street, Manhattan",
+    "frontage_m": 20.34,
+    "roof_height_m": 16.78,
+    "sidewalk_width_m": 3.4,
+    "sidewalk_top_y_m": 0.07
+  },
+  "worldShot": "shots/world.jpg",
+  "streetClip": "shots/street.mp4",
+  "counts": {
+    "total": 30,
+    "built": 4,
+    "open": 26
+  },
+  "items": [
+    {
+      "item_id": "a001",
+      "title": "Corner Cast-Iron Kerb Bollards",
+      "points": 1,
+      "slot_path": "parts/a001",
+      "slot_kind": "bundle",
+      "built": true,
+      "builder": "~orchard-seed",
+      "arrivedAt": "2026-12-02T06:00:00Z",
+      "shotUrl": "shots/parts/a001.jpg",
+      "detail": {
+        "summary": "A matched pair of fluted cast-iron bollards protecting the Orchard and Delancey pedestrian apron. Stepped octagonal plinths, lathe-turned bronze collars, chamfered granite curb tie, and domed finials anchor the corner silhouette.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Symmetric turned cast-iron profile repeated cleanly across two kerb bases with bevelled fluting."
+        },
+        "slot_box": {
+          "min": [
+            18.2,
+            0.068,
+            2.775
+          ],
+          "max": [
+            20,
+            1.15,
+            3.25
+          ]
+        },
+        "preview": "shots/parts/a001.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [18.2..20], Y [0.068..1.15], Z [2.775..3.25] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Two fluted cast-iron bollards with stepped octagonal plinths, bronze collars, and domed finials.",
+          "Seated cleanly on the sidewalk slab at Y = 0.07 m within 15 mm of corner-bollard-base."
+        ]
+      },
+      "spec": {
+        "family": "street-bollards",
+        "tier": "starter",
+        "anchor": {
+          "name": "corner-bollard-base",
+          "at": [
+            19.1,
+            0.07,
+            2.95
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            18.2,
+            0.068,
+            2.775
+          ],
+          "max": [
+            20,
+            1.15,
+            3.25
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            0.95,
+            0.72,
+            0.16
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": {
+        "gltfUrl": "parts/a001/part.gltf",
+        "metaUrl": "parts/a001/part.json",
+        "bundle_sha256": "d7fa0bb3fdab1ed85553949842ad3a5f468018694c56954ee5d6d2b727b4b7fd",
+        "total_bytes": 103716,
+        "file_count": 2,
+        "seed": true,
+        "title": "Corner Cast-Iron Kerb Bollards",
+        "note": "Lathe-turned fluted cast-iron bollards with bronze collars, hex bolts, and bevelled granite plinth.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0"
+      },
+      "geometry": {
+        "triangles": 3964,
+        "vertices": 2480,
+        "parts": 11,
+        "materials": 3,
+        "textures": 0,
+        "surface_area_m2": 3.1448,
+        "degenerate_triangles": 0,
+        "degenerate_ratio": 0,
+        "off_axis_area_share": 0.6066,
+        "distinct_normals": 552,
+        "anchor_gap_m": 0,
+        "total_bytes": 103716,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            18.37000036239624,
+            0.06999999843537807,
+            2.7900000512599945
+          ],
+          "max": [
+            19.830000400543213,
+            1.1059999987483025,
+            3.110000044107437
+          ],
+          "extent": [
+            1.4600000381469727,
+            1.0360000003129244,
+            0.3199999928474426
+          ]
+        },
+        "fingerprint_hash": "3561b604dc1c8a4aa3f2a1579ce20dbdf2201d6557ff5e1186661b8fd9de9a3b"
+      }
+    },
+    {
+      "item_id": "a002",
+      "title": "Level 1 Dressed Brownstone Window Bay",
+      "points": 3,
+      "slot_path": "parts/a002",
+      "slot_kind": "bundle",
+      "built": true,
+      "builder": "~orchard-seed",
+      "arrivedAt": "2026-12-02T06:10:00Z",
+      "shotUrl": "shots/parts/a002.jpg",
+      "detail": {
+        "summary": "One complete first-floor tenement window bay on the Orchard Street brick plane. Combines a bevelled projecting sill on scrolled corbels, chamfered stone reveals, six-over-six timber sash, and a segmental-arch voussoir hood with raised keystone.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Coordinates carved stone mouldings, curved arch voussoirs, and recessed divided sash joinery."
+        },
+        "slot_box": {
+          "min": [
+            2.55,
+            3.85,
+            0.0225
+          ],
+          "max": [
+            4.35,
+            6.45,
+            0.34
+          ]
+        },
+        "preview": "shots/parts/a002.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [2.55..4.35], Y [3.85..6.45], Z [0.0225..0.34] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Projecting bevelled sill with scrolled corbels, chamfered stone jambs, divided timber sash, and arched keystone hood.",
+          "Mounted flush against the facade wall plane at Z = 0.0225 m within 15 mm."
+        ]
+      },
+      "spec": {
+        "family": "window-bay",
+        "tier": "standard",
+        "anchor": {
+          "name": "window-1-wall-tie",
+          "at": [
+            3.45,
+            5.12,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            2.55,
+            3.85,
+            0.0225
+          ],
+          "max": [
+            4.35,
+            6.45,
+            0.34
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            1.15,
+            1.8,
+            0.14
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": {
+        "gltfUrl": "parts/a002/part.gltf",
+        "metaUrl": "parts/a002/part.json",
+        "bundle_sha256": "f64036ee1b1239ecce8479b9b79ecee87f86efb1b76a1e795645f48cf4ef3df7",
+        "total_bytes": 245767,
+        "file_count": 2,
+        "seed": true,
+        "title": "Level 1 Dressed Brownstone Window Bay",
+        "note": "Carved brownstone window surround with scrolled Bezier corbels, arched voussoirs, swept hood crown, and 6-over-6 sash.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0"
+      },
+      "geometry": {
+        "triangles": 11162,
+        "vertices": 6100,
+        "parts": 36,
+        "materials": 5,
+        "textures": 0,
+        "surface_area_m2": 16.2108,
+        "degenerate_triangles": 8,
+        "degenerate_ratio": 0.00072,
+        "off_axis_area_share": 0.2303,
+        "distinct_normals": 965,
+        "anchor_gap_m": 0.0005,
+        "total_bytes": 245767,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            2.6200000643730164,
+            3.859974756836891,
+            0.022999994456768036
+          ],
+          "max": [
+            4.280000030994415,
+            6.418147563934326,
+            0.30250000953674316
+          ],
+          "extent": [
+            1.659999966621399,
+            2.558172807097435,
+            0.27950001507997513
+          ]
+        },
+        "fingerprint_hash": "1ee7b9aa9287d386af56fdd9bc14f761382c33e7263c2f297f2c7ec11e50ae16"
+      }
+    },
+    {
+      "item_id": "a003",
+      "title": "Lower Fire-Escape Balcony Bay",
+      "points": 6,
+      "slot_path": "parts/a003",
+      "slot_kind": "bundle",
+      "built": true,
+      "builder": "~orchard-seed",
+      "arrivedAt": "2026-12-02T06:20:00Z",
+      "shotUrl": "shots/parts/a003.jpg",
+      "detail": {
+        "summary": "The signature lower ironwork landing nearest Delancey spanning two upper windows at 103 Orchard. Features bevelled grated bar deck slats, riveted outer channel rim, curved-bracket diagonal wall braces, turned corner newels with spherical finials, and twenty-four collared pickets.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Dense open ironwork combining repetitive chamfered grating, curved underside braces, and turned picket balusters."
+        },
+        "slot_box": {
+          "min": [
+            13.62,
+            3.35,
+            0.0225
+          ],
+          "max": [
+            17.52,
+            5.2,
+            1.12
+          ]
+        },
+        "preview": "shots/parts/a003.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [13.62..17.52], Y [3.35..5.2], Z [0.0225..1.12] m.",
+          "Triangle budget (showcase): 20000 to 60000 unique triangles, >= 8 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Bevelled deck grating, flanged outer channel rim, bolted diagonal braces, turned newels, and collared picket balustrade.",
+          "Anchored at corner-balcony-wall-tie on Z = 0.0225 m clearing the facade brick plane."
+        ]
+      },
+      "spec": {
+        "family": "fire-escape-balcony",
+        "tier": "showcase",
+        "anchor": {
+          "name": "corner-balcony-wall-tie",
+          "at": [
+            15.56,
+            4.04,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            13.62,
+            3.35,
+            0.0225
+          ],
+          "max": [
+            17.52,
+            5.2,
+            1.12
+          ]
+        },
+        "limits": {
+          "min_triangles": 20000,
+          "max_triangles": 60000,
+          "max_vertices": 160000,
+          "min_parts": 8,
+          "min_materials": 2,
+          "min_surface_area_m2": 3,
+          "min_extent_m": [
+            3.2,
+            1.15,
+            0.78
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.06
+        }
+      },
+      "part": {
+        "gltfUrl": "parts/a003/part.gltf",
+        "metaUrl": "parts/a003/part.json",
+        "bundle_sha256": "1b473d12f17a8f784f6c63bed12dc8c9088d85c8010f7d0792793ee6a4baca8d",
+        "total_bytes": 594666,
+        "file_count": 2,
+        "seed": true,
+        "title": "Lower Fire-Escape Balcony Bay",
+        "note": "Riveted fire-escape landing with bevelled grate bars, Bezier brace scrolls, turned newels, frieze rings, and collared pickets.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0"
+      },
+      "geometry": {
+        "triangles": 26008,
+        "vertices": 13412,
+        "parts": 48,
+        "materials": 3,
+        "textures": 0,
+        "surface_area_m2": 12.8039,
+        "degenerate_triangles": 0,
+        "degenerate_ratio": 0,
+        "off_axis_area_share": 0.5341,
+        "distinct_normals": 682,
+        "anchor_gap_m": 0.0005,
+        "total_bytes": 594666,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            13.68400026857853,
+            3.390000008046627,
+            0.022999998182058334
+          ],
+          "max": [
+            17.435999616980553,
+            5.128000006079674,
+            1.002999996766448
+          ],
+          "extent": [
+            3.7519993484020233,
+            1.7379999980330467,
+            0.9799999985843897
+          ]
+        },
+        "fingerprint_hash": "d2c23f4a039ef96fc8ee0283f2c57db8fdfb6aad19826fbccafb6e8f249fbaf2"
+      }
+    },
+    {
+      "item_id": "a004",
+      "title": "Corner Cast-Iron Fire Hydrant",
+      "points": 1,
+      "slot_path": "parts/a004",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Compact cast-iron fire hydrant set back from the Delancey kerb ramp. Distinct bolted base flange, fluted barrel, twin opposed capped hose outlets, front pumper nozzle, and domed operating bonnet.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Compact lathe-turned cast-iron assembly with clean radial bolt and nozzle details."
+        },
+        "slot_box": {
+          "min": [
+            18.35,
+            0.068,
+            2.25
+          ],
+          "max": [
+            19.15,
+            1.02,
+            2.77
+          ]
+        },
+        "preview": "thumbs/slot-a004.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [18.35..19.15], Y [0.068..1.02], Z [2.25..2.77] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Bolted foot flange, fluted barrel, shoulder collar, opposed capped nozzles, front pumper outlet, and domed bonnet.",
+          "Seated on the sidewalk at Y = 0.07 m within 15 mm of hydrant-flange-centre."
+        ]
+      },
+      "spec": {
+        "family": "corner-hydrant",
+        "tier": "starter",
+        "anchor": {
+          "name": "hydrant-flange-centre",
+          "at": [
+            18.75,
+            0.07,
+            2.55
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            18.35,
+            0.068,
+            2.25
+          ],
+          "max": [
+            19.15,
+            1.02,
+            2.77
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            0.34,
+            0.62,
+            0.24
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a005",
+      "title": "Level 2 Carved Brownstone Sill",
+      "points": 1,
+      "slot_path": "parts/a005",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Projecting carved brownstone sill beneath the second-floor north-bay window at 103 Orchard. Supported by twin fluted corbel lugs with a weathered drip undercut catching afternoon light.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Focused stone moulding profile with bevelled wash slope and paired scrolled corbels."
+        },
+        "slot_box": {
+          "min": [
+            6.05,
+            6.95,
+            0.0225
+          ],
+          "max": [
+            7.65,
+            7.55,
+            0.3
+          ]
+        },
+        "preview": "thumbs/slot-a005.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [6.05..7.65], Y [6.95..7.55], Z [0.0225..0.3] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Bevelled sill ledge, sloped top wash, drip undercut, and paired carved corbel brackets.",
+          "Mounted flush against the facade wall plane at Z = 0.0225 m."
+        ]
+      },
+      "spec": {
+        "family": "window-sill",
+        "tier": "starter",
+        "anchor": {
+          "name": "window-2-sill-tie",
+          "at": [
+            6.85,
+            7.22,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            6.05,
+            6.95,
+            0.0225
+          ],
+          "max": [
+            7.65,
+            7.55,
+            0.3
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            1.1,
+            0.16,
+            0.14
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a006",
+      "title": "Wrought-Iron Hanging Sign Bracket",
+      "points": 1,
+      "slot_path": "parts/a006",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Scrolled wrought-iron wall bracket mounted on the ground-floor pier between the south shopfront and vestibule. Carries decorative C-scroll struts, forged wall backplate, suspension rings, and a framed oval blade sign.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Compact forged-iron scroll curves paired with a suspended bevelled signboard."
+        },
+        "slot_box": {
+          "min": [
+            6.4,
+            2.55,
+            0.0225
+          ],
+          "max": [
+            7.1,
+            3.55,
+            0.98
+          ]
+        },
+        "preview": "thumbs/slot-a006.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [6.4..7.1], Y [2.55..3.55], Z [0.0225..0.98] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Bolted wall backplate, scrolled iron arm with curved volutes, hanging rings, and bevelled sign plaque.",
+          "Mounted flush against the facade wall plane at Z = 0.0225 m."
+        ]
+      },
+      "spec": {
+        "family": "sign-bracket",
+        "tier": "starter",
+        "anchor": {
+          "name": "sign-bracket-wall-plate",
+          "at": [
+            6.75,
+            3.15,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            6.4,
+            2.55,
+            0.0225
+          ],
+          "max": [
+            7.1,
+            3.55,
+            0.98
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            0.16,
+            0.65,
+            0.65
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a007",
+      "title": "Cast-Iron and Timber Sidewalk Bench",
+      "points": 1,
+      "slot_path": "parts/a007",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Classic Lower East Side sidewalk bench placed along the kerbside furnishings strip. Combines curved cast-iron scroll armrests and splayed legs with contoured slatted hardwood seat and backrest rails.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Curved cast-iron side frames mirrored cleanly across contoured timber slats."
+        },
+        "slot_box": {
+          "min": [
+            7.6,
+            0.068,
+            2.25
+          ],
+          "max": [
+            9.8,
+            0.98,
+            3.05
+          ]
+        },
+        "preview": "thumbs/slot-a007.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [7.6..9.8], Y [0.068..0.98], Z [2.25..3.05] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Curved cast-iron end frames with armrests, centre brace, and contoured bevelled wood slats.",
+          "Seated cleanly on the sidewalk slab at Y = 0.07 m within 15 mm of bench-foot-centre."
+        ]
+      },
+      "spec": {
+        "family": "street-bench",
+        "tier": "starter",
+        "anchor": {
+          "name": "bench-foot-centre",
+          "at": [
+            8.7,
+            0.07,
+            2.65
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            7.6,
+            0.068,
+            2.25
+          ],
+          "max": [
+            9.8,
+            0.98,
+            3.05
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            1.5,
+            0.72,
+            0.52
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a008",
+      "title": "Siamese Two-Way Wall Standpipe",
+      "points": 1,
+      "slot_path": "parts/a008",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Cast-brass and red-iron two-way fire department standpipe connection mounted low on the Delancey corner pier of 103 Orchard. Features a circular lettered escutcheon plate, Y-body manifold, twin angled clapper inlets, and chained caps.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Compact branching cast-metal pipe fittings with turned threaded brass couplings."
+        },
+        "slot_box": {
+          "min": [
+            19.2,
+            0.35,
+            0.0225
+          ],
+          "max": [
+            20,
+            1.12,
+            0.44
+          ]
+        },
+        "preview": "thumbs/slot-a008.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [19.2..20], Y [0.35..1.12], Z [0.0225..0.44] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Circular wall escutcheon, Y-body manifold, twin threaded brass inlets, and tethered swivel caps.",
+          "Mounted flush against Z = 0.0225 m within 15 mm of standpipe-wall-plate."
+        ]
+      },
+      "spec": {
+        "family": "wall-standpipe",
+        "tier": "starter",
+        "anchor": {
+          "name": "standpipe-wall-plate",
+          "at": [
+            19.6,
+            0.72,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            19.2,
+            0.35,
+            0.0225
+          ],
+          "max": [
+            20,
+            1.12,
+            0.44
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            0.32,
+            0.34,
+            0.18
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a009",
+      "title": "Sidewalk Steel Bicycle Rack",
+      "points": 1,
+      "slot_path": "parts/a009",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Paired circular NYC sidewalk bicycle hoops bolted along the kerbside furnishings strip. Heavy tubular steel rings with welded centre crossbars, collar sleeves, and bevelled anchor plates.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Clean swept tubular steel hoops mounted on bolted sidewalk flange plates."
+        },
+        "slot_box": {
+          "min": [
+            13.2,
+            0.068,
+            2.45
+          ],
+          "max": [
+            15.2,
+            1.05,
+            3.05
+          ]
+        },
+        "preview": "thumbs/slot-a009.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [13.2..15.2], Y [0.068..1.05], Z [2.45..3.05] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Two circular tubular steel hoops, welded centre bars, collar rings, and bolted base flanges.",
+          "Seated cleanly on the sidewalk slab at Y = 0.07 m."
+        ]
+      },
+      "spec": {
+        "family": "bicycle-rack",
+        "tier": "starter",
+        "anchor": {
+          "name": "bike-hoop-base",
+          "at": [
+            14.2,
+            0.07,
+            2.75
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            13.2,
+            0.068,
+            2.45
+          ],
+          "max": [
+            15.2,
+            1.05,
+            3.05
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            1.2,
+            0.72,
+            0.16
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a010",
+      "title": "Cast-Iron Tree Pit Grate",
+      "points": 1,
+      "slot_path": "parts/a010",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Two-piece slotted cast-iron tree grate and low corner guard rail framed flush in the Orchard Street sidewalk bed. Radial drainage slots and raised concentric ribs surround a central trunk opening.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Radial cast-iron lattice with bevelled slot edges and low corner guard hoops."
+        },
+        "slot_box": {
+          "min": [
+            4.5,
+            0.068,
+            1.75
+          ],
+          "max": [
+            6.3,
+            0.42,
+            3.35
+          ]
+        },
+        "preview": "thumbs/slot-a010.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [4.5..6.3], Y [0.068..0.42], Z [1.75..3.35] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Outer cast-iron frame, circular trunk collar, radial slotted grate ribs, and corner guard hoops.",
+          "Seated at sidewalk level Y = 0.07 m within 15 mm of tree-grate-corner."
+        ]
+      },
+      "spec": {
+        "family": "tree-pit-grate",
+        "tier": "starter",
+        "anchor": {
+          "name": "tree-grate-corner",
+          "at": [
+            5.4,
+            0.07,
+            2.55
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            4.5,
+            0.068,
+            1.75
+          ],
+          "max": [
+            6.3,
+            0.42,
+            3.35
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            1.3,
+            0.06,
+            1.2
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a011",
+      "title": "Hooded Corner Street Mailbox",
+      "points": 1,
+      "slot_path": "parts/a011",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Classic four-legged sheet-steel corner collection box near the Delancey apron. Features an arched rain hood, recessed pull-down mail chute with handle, bevelled corner seams, and riveted inspection door.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Curved cylindrical rain hood joined cleanly over a bevelled four-legged steel cabinet."
+        },
+        "slot_box": {
+          "min": [
+            16.65,
+            0.068,
+            2.25
+          ],
+          "max": [
+            17.55,
+            1.45,
+            3.05
+          ]
+        },
+        "preview": "thumbs/slot-a011.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [16.65..17.55], Y [0.068..1.45], Z [2.25..3.05] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Four splayed steel legs, bevelled cabinet body, hinged pull chute, and curved top hood.",
+          "Seated at sidewalk level Y = 0.07 m within 15 mm of mailbox-foot-centre."
+        ]
+      },
+      "spec": {
+        "family": "street-mailbox",
+        "tier": "starter",
+        "anchor": {
+          "name": "mailbox-foot-centre",
+          "at": [
+            17.1,
+            0.07,
+            2.65
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            16.65,
+            0.068,
+            2.25
+          ],
+          "max": [
+            17.55,
+            1.45,
+            3.05
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            0.46,
+            1.08,
+            0.42
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a012",
+      "title": "Jointed Orchard Granite Kerb Run",
+      "points": 1,
+      "slot_path": "parts/a012",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Six hand-dressed granite kerb stones lining the Orchard Street gutter edge with chamfered noses, recessed mortar joints, and subtle worn-edge bevels along the street line.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Repeated dressed-stone kerb blocks with bullnose bevels and recessed joint seams."
+        },
+        "slot_box": {
+          "min": [
+            6.2,
+            -0.085,
+            3.402
+          ],
+          "max": [
+            13.8,
+            0.14,
+            3.68
+          ]
+        },
+        "preview": "thumbs/slot-a012.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [6.2..13.8], Y [-0.085..0.14], Z [3.402..3.68] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Six distinct bevelled granite kerb blocks with rounded gutter noses and recessed joints.",
+          "Seated on the gutter base Y = -0.08 m along Z = 3.48 m clearing the sidewalk slab."
+        ]
+      },
+      "spec": {
+        "family": "granite-kerb",
+        "tier": "starter",
+        "anchor": {
+          "name": "kerb-run-start",
+          "at": [
+            10,
+            -0.08,
+            3.48
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": -0.08,
+          "label": "gutter base Y = -0.08 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            6.2,
+            -0.085,
+            3.402
+          ],
+          "max": [
+            13.8,
+            0.14,
+            3.68
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            6.5,
+            0.16,
+            0.16
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a013",
+      "title": "Upper Cornice Dentil Course",
+      "points": 1,
+      "slot_path": "parts/a013",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "A rhythmic horizontal row of weathered sheet-zinc dentil blocks and curved ogee bed moulding running below the main roof cornice of 103 Orchard.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Arrayed chamfered dentil blocks seated beneath a swept curved bed moulding profile."
+        },
+        "slot_box": {
+          "min": [
+            0.2,
+            15.6,
+            0.0225
+          ],
+          "max": [
+            20.14,
+            16.02,
+            0.34
+          ]
+        },
+        "preview": "thumbs/slot-a013.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [0.2..20.14], Y [15.6..16.02], Z [0.0225..0.34] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Continuous swept ogee backing moulding carrying at least 24 bevelled dentil blocks.",
+          "Mounted along the upper facade plane at Z = 0.0225 m."
+        ]
+      },
+      "spec": {
+        "family": "cornice-dentils",
+        "tier": "starter",
+        "anchor": {
+          "name": "cornice-dentil-tie",
+          "at": [
+            10.17,
+            15.85,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            0.2,
+            15.6,
+            0.0225
+          ],
+          "max": [
+            20.14,
+            16.02,
+            0.34
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            18,
+            0.18,
+            0.12
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a014",
+      "title": "Paired Diamond-Plate Cellar Hatch",
+      "points": 1,
+      "slot_path": "parts/a014",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Heavy paired steel sidewalk cellar doors seated beside the north stoop. Features a bevelled steel perimeter curb frame, sloped pitched leaves, raised tread ribs, centre weather astragal, and forged barrel hinges.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 15,
+          "model": "light",
+          "label": "light effort",
+          "why": "Low-profile pitched steel leaves with tubular barrel hinges, lift rings, and bevelled frame."
+        },
+        "slot_box": {
+          "min": [
+            1.96,
+            0.068,
+            0.45
+          ],
+          "max": [
+            3.66,
+            0.28,
+            1.85
+          ]
+        },
+        "preview": "thumbs/slot-a014.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [1.96..3.66], Y [0.068..0.28], Z [0.45..1.85] m.",
+          "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Bevelled steel kerb frame, paired pitched leaves, centre astragal, barrel hinges, and recessed lift rings.",
+          "Seated on sidewalk at Y = 0.07 m clearing the facade brick plane."
+        ]
+      },
+      "spec": {
+        "family": "cellar-hatch",
+        "tier": "starter",
+        "anchor": {
+          "name": "cellar-frame-tie",
+          "at": [
+            2.8,
+            0.07,
+            1.15
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            1.96,
+            0.068,
+            0.45
+          ],
+          "max": [
+            3.66,
+            0.28,
+            1.85
+          ]
+        },
+        "limits": {
+          "min_triangles": 1500,
+          "max_triangles": 8000,
+          "max_vertices": 40000,
+          "min_parts": 3,
+          "min_materials": 2,
+          "min_surface_area_m2": 0.45,
+          "min_extent_m": [
+            1.2,
+            0.06,
+            1.05
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.04
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a015",
+      "title": "Crook-Arm Cast-Iron Street Lamp",
+      "points": 3,
+      "slot_path": "parts/a015",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Lower East Side cast-iron street lamp post rising from a stepped octagonal pedestal to a sweeping shepherd-crook arm, scroll stay bracket, and ribbed pendant luminaire.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Combines tapered fluted column turning, smooth curved overhead crook, and multi-part lantern."
+        },
+        "slot_box": {
+          "min": [
+            11.15,
+            0.068,
+            2.15
+          ],
+          "max": [
+            12.45,
+            5.1,
+            3.38
+          ]
+        },
+        "preview": "thumbs/slot-a015.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [11.15..12.45], Y [0.068..5.1], Z [2.15..3.38] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Octagonal pedestal base, fluted tapered column, swept curved crook arm, scroll stay, and glass lantern.",
+          "Seated at sidewalk level Y = 0.07 m within 15 mm of lamp-base-centre."
+        ]
+      },
+      "spec": {
+        "family": "street-lamp",
+        "tier": "standard",
+        "anchor": {
+          "name": "lamp-base-centre",
+          "at": [
+            11.8,
+            0.07,
+            2.82
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            11.15,
+            0.068,
+            2.15
+          ],
+          "max": [
+            12.45,
+            5.1,
+            3.38
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            0.45,
+            4.1,
+            0.72
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a016",
+      "title": "Level 2 Arched Window Bay",
+      "points": 3,
+      "slot_path": "parts/a016",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Second-floor arched brownstone window bay directly above the Level 1 seed window. Pairs a moulded sill on scrolled corbels with chamfered reveals, six-over-six timber sash, and a curved segmental keystone hood.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Detailed carved masonry arch, bevelled reveals, and recessed muntin grid at second-storey height."
+        },
+        "slot_box": {
+          "min": [
+            2.55,
+            6.95,
+            0.0225
+          ],
+          "max": [
+            4.35,
+            9.55,
+            0.34
+          ]
+        },
+        "preview": "thumbs/slot-a016.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [2.55..4.35], Y [6.95..9.55], Z [0.0225..0.34] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Carved sill with corbels, chamfered jambs, divided timber sash, recessed glass, and arched hood.",
+          "Mounted cleanly against the facade wall plane at Z = 0.0225 m."
+        ]
+      },
+      "spec": {
+        "family": "window-bay",
+        "tier": "standard",
+        "anchor": {
+          "name": "window-2-surround-tie",
+          "at": [
+            3.45,
+            8.22,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            2.55,
+            6.95,
+            0.0225
+          ],
+          "max": [
+            4.35,
+            9.55,
+            0.34
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            1.15,
+            1.8,
+            0.14
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a017",
+      "title": "Level 3 Arched Window Bay",
+      "points": 3,
+      "slot_path": "parts/a017",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Third-floor tenement window bay maintaining vertical bay alignment up the Orchard elevation. Pairs deep-set dark timber frames with weathered brownstone hood mouldings and grooved sill corbels.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Coordinates curved voussoir relief moulding with deep sash joinery."
+        },
+        "slot_box": {
+          "min": [
+            2.55,
+            10.05,
+            0.0225
+          ],
+          "max": [
+            4.35,
+            12.65,
+            0.34
+          ]
+        },
+        "preview": "thumbs/slot-a017.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [2.55..4.35], Y [10.05..12.65], Z [0.0225..0.34] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Bevelled sill with corbels, stepped stone reveals, recessed sash, and arched lintel hood.",
+          "Anchored flush to Z = 0.0225 m within 15 mm of window-3-surround-tie."
+        ]
+      },
+      "spec": {
+        "family": "window-bay",
+        "tier": "standard",
+        "anchor": {
+          "name": "window-3-surround-tie",
+          "at": [
+            3.45,
+            11.32,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            2.55,
+            10.05,
+            0.0225
+          ],
+          "max": [
+            4.35,
+            12.65,
+            0.34
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            1.15,
+            1.8,
+            0.14
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a018",
+      "title": "Level 4 Crowned Window Bay",
+      "points": 3,
+      "slot_path": "parts/a018",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Fourth-floor crowned window bay directly below the roof cornice band. Uses a bracketed triangular pediment cap with scrolled console ears over deep recessed timber sash.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Pedimented top-floor stone cap with moulded raking cornice and scrolled side consoles."
+        },
+        "slot_box": {
+          "min": [
+            2.55,
+            13.15,
+            0.0225
+          ],
+          "max": [
+            4.35,
+            15.55,
+            0.36
+          ]
+        },
+        "preview": "thumbs/slot-a018.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [2.55..4.35], Y [13.15..15.55], Z [0.0225..0.36] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Bracketed pediment stone cap, moulded sill, chamfered jamb reveals, and recessed divided sash.",
+          "Mounted flush against facade wall plane at Z = 0.0225 m."
+        ]
+      },
+      "spec": {
+        "family": "window-bay",
+        "tier": "standard",
+        "anchor": {
+          "name": "window-4-surround-tie",
+          "at": [
+            3.45,
+            14.35,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            2.55,
+            13.15,
+            0.0225
+          ],
+          "max": [
+            4.35,
+            15.55,
+            0.36
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            1.15,
+            1.75,
+            0.14
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a019",
+      "title": "Sheet-Metal Roof Cornice and Modillion Brackets",
+      "points": 6,
+      "slot_path": "parts/a019",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Crowning pressed-zinc roof cornice running across the full 20.34 m Orchard frontage. Carries a sweeping curved cyma crown moulding, recessed coffered soffit panels, end return piers, and fourteen scrolled modillion brackets.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Full-width architectural cornice combining continuous curved profiles with repeated sculpted scroll brackets."
+        },
+        "slot_box": {
+          "min": [
+            0.15,
+            16.05,
+            0.0225
+          ],
+          "max": [
+            20.19,
+            16.78,
+            0.68
+          ]
+        },
+        "preview": "thumbs/slot-a019.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [0.15..20.19], Y [16.05..16.78], Z [0.0225..0.68] m.",
+          "Triangle budget (showcase): 20000 to 60000 unique triangles, >= 8 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Swept curved crown fascia, coffered soffit panels, and at least 12 sculpted scrolled modillion brackets.",
+          "Mounted along Z = 0.0225 m clearing the brick facade plane."
+        ]
+      },
+      "spec": {
+        "family": "roof-cornice",
+        "tier": "showcase",
+        "anchor": {
+          "name": "cornice-brackets-tie",
+          "at": [
+            10.17,
+            16.35,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            0.15,
+            16.05,
+            0.0225
+          ],
+          "max": [
+            20.19,
+            16.78,
+            0.68
+          ]
+        },
+        "limits": {
+          "min_triangles": 20000,
+          "max_triangles": 60000,
+          "max_vertices": 160000,
+          "min_parts": 8,
+          "min_materials": 2,
+          "min_surface_area_m2": 3,
+          "min_extent_m": [
+            18.5,
+            0.45,
+            0.35
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.06
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a020",
+      "title": "South Glazed Shopfront Display Bay",
+      "points": 3,
+      "slot_path": "parts/a020",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Ground-floor tenement storefront bay south of the main entrance. Combines a bevel-panelled timber bulkhead, fluted cast-iron flanking pilasters with moulded capitals, display glazing frames, and divided transom lights.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Coordinates turned cast-iron pilasters, panelled bulkhead mouldings, and slender transom bars."
+        },
+        "slot_box": {
+          "min": [
+            2.95,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            6.25,
+            3.34,
+            0.42
+          ]
+        },
+        "preview": "thumbs/slot-a020.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [2.95..6.25], Y [0.068..3.34], Z [0.0225..0.42] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Panelled bulkhead base, fluted cast-iron pilasters, bevelled glazing mullions, and transom cornice.",
+          "Seated on sidewalk Y = 0.07 m and tied to shop-south-tie."
+        ]
+      },
+      "spec": {
+        "family": "shopfront-bay",
+        "tier": "standard",
+        "anchor": {
+          "name": "shop-south-tie",
+          "at": [
+            4.6,
+            0.07,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            2.95,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            6.25,
+            3.34,
+            0.42
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            2.6,
+            2.8,
+            0.18
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a021",
+      "title": "Centre Glazed Shopfront Display Bay",
+      "points": 3,
+      "slot_path": "parts/a021",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Central Orchard Street display window bay directly beneath the striped shop awning. Framed by fluted cast-iron piers with foliated capitals, deep bevelled sill shelving, and recessed vitrine glazing.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Balances wide vitrine glazing with turned cast-iron piers and bevelled bulkhead panelling."
+        },
+        "slot_box": {
+          "min": [
+            9.4,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            13.15,
+            2.54,
+            0.42
+          ]
+        },
+        "preview": "thumbs/slot-a021.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [9.4..13.15], Y [0.068..2.54], Z [0.0225..0.42] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Fluted cast-iron flanking piers, bevel-panelled knee wall, and recessed display glazing.",
+          "Seated cleanly on sidewalk Y = 0.07 m below the awning zone at Y = 2.54 m."
+        ]
+      },
+      "spec": {
+        "family": "shopfront-bay",
+        "tier": "standard",
+        "anchor": {
+          "name": "shop-centre-tie",
+          "at": [
+            11.27,
+            0.07,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            9.4,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            13.15,
+            2.54,
+            0.42
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            2.9,
+            2,
+            0.18
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a022",
+      "title": "Corner Glazed Shopfront Display Bay",
+      "points": 3,
+      "slot_path": "parts/a022",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "North-east shopfront bay nearest Delancey Street, wrapping the corner vitrine with octagonal cast-iron plinth bases, chamfered corner mullions, panelled timber bulkhead, and moulded cornice.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Corner shopfront proportions tying cast-iron column capitals into the Delancey return pier."
+        },
+        "slot_box": {
+          "min": [
+            15.7,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            19.1,
+            3.34,
+            0.42
+          ]
+        },
+        "preview": "thumbs/slot-a022.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [15.7..19.1], Y [0.068..3.34], Z [0.0225..0.42] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Cast-iron plinths and pilasters, vitrine mullions, panelled timber bulkhead, and upper fascia.",
+          "Seated on sidewalk Y = 0.07 m within 15 mm of shop-corner-tie."
+        ]
+      },
+      "spec": {
+        "family": "shopfront-bay",
+        "tier": "standard",
+        "anchor": {
+          "name": "shop-corner-tie",
+          "at": [
+            17.4,
+            0.07,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            15.7,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            19.1,
+            3.34,
+            0.42
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            2.6,
+            2.8,
+            0.18
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a023",
+      "title": "Recessed Panelled Shop Entrance Door",
+      "points": 3,
+      "slot_path": "parts/a023",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Double-leaf painted timber entrance door set in a shallow glazed vestibule with raised bevelled panels, arched upper window lights, brass kickplates, and curved tubular pull handles.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Detailed recessed double door leaves with bevelled stiles, curved pulls, and brass hardware."
+        },
+        "slot_box": {
+          "min": [
+            7.2,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            9,
+            2.65,
+            0.38
+          ]
+        },
+        "preview": "thumbs/slot-a023.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [7.2..9], Y [0.068..2.65], Z [0.0225..0.38] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Moulded outer jamb casing, paired bevel-panelled timber leaves, glazed lights, kickplates, and curved brass pulls.",
+          "Seated at sidewalk level Y = 0.07 m and tied to shop-door-tie."
+        ]
+      },
+      "spec": {
+        "family": "shop-door",
+        "tier": "standard",
+        "anchor": {
+          "name": "shop-door-tie",
+          "at": [
+            8.1,
+            0.07,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            7.2,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            9,
+            2.65,
+            0.38
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            1.3,
+            2.2,
+            0.14
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a024",
+      "title": "Divided Entrance Fanlight Transom",
+      "points": 3,
+      "slot_path": "parts/a024",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Glazed arched fanlight transom spanning above the recessed shop entrance door. Combines a curved radiating muntin web, bevelled transom bar, and recessed painted wood perimeter casing.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Curved radiating fanlight muntins and moulded transom cornice bar."
+        },
+        "slot_box": {
+          "min": [
+            7.2,
+            2.66,
+            0.0225
+          ],
+          "max": [
+            9,
+            3.46,
+            0.32
+          ]
+        },
+        "preview": "thumbs/slot-a024.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [7.2..9], Y [2.66..3.46], Z [0.0225..0.32] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Moulded transom sill bar, perimeter casing, arched radiating muntins, and recessed glass lights.",
+          "Mounted flush against Z = 0.0225 m within 15 mm of shop-transom-tie."
+        ]
+      },
+      "spec": {
+        "family": "shop-transom",
+        "tier": "standard",
+        "anchor": {
+          "name": "shop-transom-tie",
+          "at": [
+            8.1,
+            3.05,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            7.2,
+            2.66,
+            0.0225
+          ],
+          "max": [
+            9,
+            3.46,
+            0.32
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            1.35,
+            0.55,
+            0.1
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a025",
+      "title": "Wrought-Iron Basement Areaway Rail",
+      "points": 3,
+      "slot_path": "parts/a025",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Low wrought-iron perimeter fence guarding the front basement lightwell. Features a bevelled granite coping curb, turned ball-finial corner newels, forged scroll frieze rings, and spearhead pickets.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Rhythmic turned-finial iron picket array with circular scroll rings over dressed stone coping."
+        },
+        "slot_box": {
+          "min": [
+            13.15,
+            0.068,
+            0.04
+          ],
+          "max": [
+            15.45,
+            1.18,
+            1.12
+          ]
+        },
+        "preview": "thumbs/slot-a025.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [13.15..15.45], Y [0.068..1.18], Z [0.04..1.12] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Bevelled granite curb coping, turned corner newels, scroll ring frieze, and pointed iron pickets.",
+          "Seated cleanly at sidewalk level Y = 0.07 m."
+        ]
+      },
+      "spec": {
+        "family": "areaway-rail",
+        "tier": "standard",
+        "anchor": {
+          "name": "areaway-rail-tie",
+          "at": [
+            14.3,
+            0.07,
+            0.55
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            13.15,
+            0.068,
+            0.04
+          ],
+          "max": [
+            15.45,
+            1.18,
+            1.12
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            1.8,
+            0.85,
+            0.72
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a026",
+      "title": "Brownstone Tenement Entry Stoop",
+      "points": 3,
+      "slot_path": "parts/a026",
+      "slot_kind": "bundle",
+      "built": true,
+      "builder": "~orchard-seed",
+      "arrivedAt": "2026-12-02T06:30:00Z",
+      "shotUrl": "shots/parts/a026.jpg",
+      "detail": {
+        "summary": "Four-step brownstone stoop leading up to the residential tenement vestibule at the north end of 103 Orchard. Combines rounded bullnose stone treads, curved-scroll cheek walls with bevelled coping, and paired wrought-iron handrails on turned newel posts.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 30,
+          "model": "standard",
+          "label": "standard effort",
+          "why": "Coordinates bullnose masonry steps, scrolled stone cheek walls, and sloped tubular wrought-iron railings."
+        },
+        "slot_box": {
+          "min": [
+            0.08,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            1.92,
+            1.62,
+            1.65
+          ]
+        },
+        "preview": "shots/parts/a026.jpg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [0.08..1.92], Y [0.068..1.62], Z [0.0225..1.65] m.",
+          "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Four rounded bullnose stone treads, scrolled cheek walls, top landing slab, turned newels, and sloped iron handrails.",
+          "Seated on sidewalk Y = 0.07 m and tied to entry-stoop-tie."
+        ]
+      },
+      "spec": {
+        "family": "entry-stoop",
+        "tier": "standard",
+        "anchor": {
+          "name": "entry-stoop-tie",
+          "at": [
+            0.95,
+            0.07,
+            0.78
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 0.07,
+          "label": "sidewalk plane Y = 0.07 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            0.08,
+            0.068,
+            0.0225
+          ],
+          "max": [
+            1.92,
+            1.62,
+            1.65
+          ]
+        },
+        "limits": {
+          "min_triangles": 6000,
+          "max_triangles": 25000,
+          "max_vertices": 90000,
+          "min_parts": 5,
+          "min_materials": 2,
+          "min_surface_area_m2": 1.1,
+          "min_extent_m": [
+            1.35,
+            0.92,
+            1.1
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.05
+        }
+      },
+      "part": {
+        "gltfUrl": "parts/a026/part.gltf",
+        "metaUrl": "parts/a026/part.json",
+        "bundle_sha256": "c0e19807ae3f15b8fe05afafaa8f3f8f2c17f2e54b6df70824b014831910db6c",
+        "total_bytes": 356109,
+        "file_count": 2,
+        "seed": true,
+        "title": "Brownstone Tenement Entry Stoop",
+        "note": "Four-step brownstone stoop with bullnose granite treads, curved Bezier cheek walls, swept stone coping, turned newels, and scrolled iron railings.",
+        "licence": "CC-BY-4.0",
+        "tool": "Blender",
+        "tool_version": "5.3.0"
+      },
+      "geometry": {
+        "triangles": 16828,
+        "vertices": 9040,
+        "parts": 43,
+        "materials": 4,
+        "textures": 0,
+        "surface_area_m2": 21.0372,
+        "degenerate_triangles": 0,
+        "degenerate_ratio": 0,
+        "off_axis_area_share": 0.3603,
+        "distinct_normals": 648,
+        "anchor_gap_m": 0,
+        "total_bytes": 356109,
+        "file_count": 2,
+        "bounds": {
+          "min": [
+            0.14799999445676804,
+            0.07000000029802322,
+            0.032999999821186066
+          ],
+          "max": [
+            1.7719999477267265,
+            1.56599997356534,
+            1.6071953736245632
+          ],
+          "extent": [
+            1.6239999532699585,
+            1.4959999732673168,
+            1.5741953738033772
+          ]
+        },
+        "fingerprint_hash": "35f9e699fe92d04c81855300eddd4e5755262fcfaece7cf3f53a54939ffcee13"
+      }
+    },
+    {
+      "item_id": "a027",
+      "title": "Striped Retractable Shop Awning",
+      "points": 6,
+      "slot_path": "parts/a027",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Wide retractable striped canvas canopy mounted above the central shopfront bay. Features a steel wall ledger, forged hinged extension arms, turned roller barrel, eleven subtly sagged cloth gores with welted seams, and scalloped hanging valance.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Complex multi-gore draped cloth slope, scalloped valance trim, and articulated forged side hardware."
+        },
+        "slot_box": {
+          "min": [
+            9.25,
+            2.55,
+            0.0225
+          ],
+          "max": [
+            13.29,
+            3.65,
+            1.48
+          ]
+        },
+        "preview": "thumbs/slot-a027.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [9.25..13.29], Y [2.55..3.65], Z [0.0225..1.48] m.",
+          "Triangle budget (showcase): 20000 to 60000 unique triangles, >= 8 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Wall ledger bar, cylindrical roller drum, articulated extension arms, sloped striped gores, and scalloped valance.",
+          "Anchored flush to centre-awning-wall-rail on Z = 0.0225 m within 15 mm."
+        ]
+      },
+      "spec": {
+        "family": "shop-awning",
+        "tier": "showcase",
+        "anchor": {
+          "name": "centre-awning-wall-rail",
+          "at": [
+            11.27,
+            3.4,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            9.25,
+            2.55,
+            0.0225
+          ],
+          "max": [
+            13.29,
+            3.65,
+            1.48
+          ]
+        },
+        "limits": {
+          "min_triangles": 20000,
+          "max_triangles": 60000,
+          "max_vertices": 160000,
+          "min_parts": 8,
+          "min_materials": 2,
+          "min_surface_area_m2": 3,
+          "min_extent_m": [
+            3.2,
+            0.65,
+            0.85
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.06
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a028",
+      "title": "Centre Stack Fire-Escape Balcony Level 1",
+      "points": 6,
+      "slot_path": "parts/a028",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Lower fire-escape landing for the centre window stack at 103 Orchard. Spans two bays above the shop awning with bevelled grated deck slats, scrolled diagonal underside wall braces, turned corner newel posts, and full picket railing.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Dense open ironwork with curved underside wall braces, turned finials, and collared vertical pickets."
+        },
+        "slot_box": {
+          "min": [
+            8,
+            3.66,
+            0.0225
+          ],
+          "max": [
+            11.9,
+            5.4,
+            1.12
+          ]
+        },
+        "preview": "thumbs/slot-a028.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [8..11.9], Y [3.66..5.4], Z [0.0225..1.12] m.",
+          "Triangle budget (showcase): 20000 to 60000 unique triangles, >= 8 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Grated deck bars, outer channel rim, bolted underside braces, turned newels, and collared vertical pickets.",
+          "Anchored flush to Z = 0.0225 m within 15 mm of centre-balcony-1-tie."
+        ]
+      },
+      "spec": {
+        "family": "fire-escape-balcony",
+        "tier": "showcase",
+        "anchor": {
+          "name": "centre-balcony-1-tie",
+          "at": [
+            9.95,
+            4.18,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            8,
+            3.66,
+            0.0225
+          ],
+          "max": [
+            11.9,
+            5.4,
+            1.12
+          ]
+        },
+        "limits": {
+          "min_triangles": 20000,
+          "max_triangles": 60000,
+          "max_vertices": 160000,
+          "min_parts": 8,
+          "min_materials": 2,
+          "min_surface_area_m2": 3,
+          "min_extent_m": [
+            3.2,
+            1.15,
+            0.78
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.06
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a029",
+      "title": "Centre Stack Fire-Escape Balcony Level 2",
+      "points": 6,
+      "slot_path": "parts/a029",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Second-level centre-stack fire-escape platform aligning directly above Level 1 with a framed stair cutout opening, heavy riveted rim channels, curved knee braces, and ornate ring-frieze railing.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Full ironwork balcony deck with stair opening header, curved brackets, and decorative balustrade."
+        },
+        "slot_box": {
+          "min": [
+            8,
+            6.75,
+            0.0225
+          ],
+          "max": [
+            11.9,
+            8.5,
+            1.12
+          ]
+        },
+        "preview": "thumbs/slot-a029.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [8..11.9], Y [6.75..8.5], Z [0.0225..1.12] m.",
+          "Triangle budget (showcase): 20000 to 60000 unique triangles, >= 8 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Grated landing deck, stair cutout frame, diagonal wall braces, turned corner posts, and pickets.",
+          "Anchored flush to Z = 0.0225 m within 15 mm of centre-balcony-2-tie."
+        ]
+      },
+      "spec": {
+        "family": "fire-escape-balcony",
+        "tier": "showcase",
+        "anchor": {
+          "name": "centre-balcony-2-tie",
+          "at": [
+            9.95,
+            7.28,
+            0.0225
+          ]
+        },
+        "ground_plane": {
+          "axis": "z",
+          "value": 0.0225,
+          "label": "facade wall plane Z = 0.0225 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            8,
+            6.75,
+            0.0225
+          ],
+          "max": [
+            11.9,
+            8.5,
+            1.12
+          ]
+        },
+        "limits": {
+          "min_triangles": 20000,
+          "max_triangles": 60000,
+          "max_vertices": 160000,
+          "min_parts": 8,
+          "min_materials": 2,
+          "min_surface_area_m2": 3,
+          "min_extent_m": [
+            3.2,
+            1.15,
+            0.78
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.06
+        }
+      },
+      "part": null,
+      "geometry": null
+    },
+    {
+      "item_id": "a030",
+      "title": "Corner Stack Fire-Escape Stair Flight",
+      "points": 6,
+      "slot_path": "parts/a030",
+      "slot_kind": "bundle",
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "shotUrl": null,
+      "detail": {
+        "summary": "Inclined cast-iron stringer stair flight climbing from above the Level 1 balcony up to Level 3 on the Delancey-side fire escape. Includes flanged diagonal stringers, eleven ribbed open treads, bolted deck shoes, and tubular twin handrails.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "label": "heavy effort",
+          "why": "Sloped flanged stringers, evenly pitched perforated treads, and angled tubular handrail stanchions."
+        },
+        "slot_box": {
+          "min": [
+            13.9,
+            5.21,
+            0.12
+          ],
+          "max": [
+            17.2,
+            8.4,
+            1.08
+          ]
+        },
+        "preview": "thumbs/slot-a030.svg",
+        "needs": [
+          "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+          "Slot box in metres (Y up): X [13.9..17.2], Y [5.21..8.4], Z [0.12..1.08] m.",
+          "Triangle budget (showcase): 20000 to 60000 unique triangles, >= 8 parts, >= 2 PBR materials.",
+          "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+          "Twin angled stringers, at least 11 ribbed treads, bolted mounting shoes, and tubular sloped handrails.",
+          "Rests on the upper shoe plane at Y = 5.22 m within 15 mm of corner-flight-shoe."
+        ]
+      },
+      "spec": {
+        "family": "fire-escape-flight",
+        "tier": "showcase",
+        "anchor": {
+          "name": "corner-flight-shoe",
+          "at": [
+            15.56,
+            5.22,
+            0.48
+          ]
+        },
+        "ground_plane": {
+          "axis": "y",
+          "value": 5.22,
+          "label": "upper stair shoe plane Y = 5.22 m"
+        },
+        "tolerance_m": 0.015,
+        "envelope": {
+          "min": [
+            13.9,
+            5.21,
+            0.12
+          ],
+          "max": [
+            17.2,
+            8.4,
+            1.08
+          ]
+        },
+        "limits": {
+          "min_triangles": 20000,
+          "max_triangles": 60000,
+          "max_vertices": 160000,
+          "min_parts": 8,
+          "min_materials": 2,
+          "min_surface_area_m2": 3,
+          "min_extent_m": [
+            1.8,
+            2.7,
+            0.45
+          ],
+          "max_degenerate_ratio": 0.02,
+          "min_off_axis_area_share": 0.15,
+          "min_distinct_normals": 18,
+          "max_texture_dim": 1024,
+          "max_files": 2,
+          "max_bytes": 2097152,
+          "min_distance": 0.06
+        }
+      },
+      "part": null,
+      "geometry": null
+    }
+  ]
+}

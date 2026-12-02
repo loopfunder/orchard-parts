@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>Orchard Street Parts · Shared 3D Street Modeled in Blender</title>
+  <link rel="stylesheet" href="./src/desk-kit.css">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalogue">Skip to street parts catalogue</a>
+
+  <header class="masthead shell">
+    <div class="brand">
+      <p class="eyebrow">Lower East Side · 103 Orchard Street · Blender Text Bundles</p>
+      <h1>Orchard Street Parts</h1>
+      <p class="lede">A shared 3D street built one Blender part at a time. Walk the sidewalk or orbit the block, inspect placed elements, and claim any open outline slot on the desk board. Your handle goes on your part's plate in the street and in the credits list.</p>
+    </div>
+    <div class="mast-actions">
+      <a class="btn btn-primary" href="https://loopfunder.com/help-build/orchard-parts">Add a part on the desk board</a>
+      <a class="btn btn-ghost" href="./CONTRIBUTING.md">How to export from Blender</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="status-strip" aria-label="Street status">
+      <div class="stat-group">
+        <span class="stat"><strong id="built-count">–</strong> placed</span>
+        <span class="stat"><strong id="open-count">–</strong> open slots</span>
+        <span class="stat"><strong id="tri-count">–</strong> street triangles</span>
+      </div>
+      <div class="honesty-pill">Embedded glTF 2.0 text bundles · Pure Node verification</div>
+    </section>
+
+    <section class="stage-grid" aria-label="Interactive 3D street">
+      <div class="viewport-card">
+        <div class="canvas-wrap">
+          <canvas id="scene-canvas" tabindex="0" aria-label="3D view of 103 Orchard Street. Drag to orbit or look around, use arrow keys or WASD to move."></canvas>
+          <div class="viewport-hud">
+            <span id="camera-label" class="hud-pill">Street overview</span>
+            <span id="viewer-status" class="hud-pill" role="status">Loading 103 Orchard Street…</span>
+          </div>
+          <div id="plate-layer" class="plate-layer" aria-label="Maker plates on placed parts"></div>
+          <div id="visitor-layer" class="visitor-layer" aria-hidden="true"></div>
+        </div>
+
+        <div class="viewport-bar">
+          <nav class="camera-nav" aria-label="Camera modes and viewpoints">
+            <button type="button" id="mode-orbit" aria-pressed="true">Orbit</button>
+            <button type="button" id="mode-walk" aria-pressed="false">Walk street</button>
+            <button type="button" data-view="overview" aria-pressed="true">Overview</button>
+            <button type="button" data-view="stoop" aria-pressed="false">Stoop</button>
+            <button type="button" data-view="window" aria-pressed="false">Window bay</button>
+            <button type="button" data-view="balcony" aria-pressed="false">Fire escape</button>
+            <button type="button" data-view="corner" aria-pressed="false">Corner</button>
+            <button type="button" data-zoom="-1.2">Zoom in</button>
+            <button type="button" data-zoom="1.2">Zoom out</button>
+          </nav>
+          <div class="utility-nav">
+            <span id="people-count" class="muted"></span>
+            <button type="button" id="toggle-visitors" aria-pressed="false">Show visitors</button>
+            <a id="replay-link" class="btn-inline" href="?replay=1">Replay</a>
+            <label class="file-btn">Preview glTF<input id="part-file-input" type="file" accept=".gltf,.glb,model/gltf+json,model/gltf-binary"></label>
+          </div>
+        </div>
+
+        <div id="walk-controls" class="walk-bar" hidden>
+          <span class="muted small">Walk along Orchard Street (keys: A/D or Left/Right along sidewalk, W/S or Up/Down toward facade, drag to look):</span>
+          <div class="camera-nav">
+            <button type="button" data-walk="-1.6,0">Walk left</button>
+            <button type="button" data-walk="1.6,0">Walk right</button>
+            <button type="button" data-walk="0,1.0">Step closer</button>
+            <button type="button" data-walk="0,-1.0">Step back</button>
+          </div>
+        </div>
+
+        <div id="preview-banner" class="preview-banner" hidden>
+          <span id="preview-banner-text"></span>
+          <button type="button" id="clear-preview">Clear preview</button>
+        </div>
+      </div>
+
+      <aside class="inspector-card" aria-label="Selected slot or placed part">
+        <div class="inspector-head">
+          <p id="insp-kicker" class="eyebrow">Selected slot</p>
+          <h2 id="insp-title" tabindex="-1">Select a placed part or open outline</h2>
+          <p id="insp-summary" class="muted">Click any part plate or wireframe outline on 103 Orchard Street to inspect its geometry numbers, slot box, Blender requirements, and board ticket.</p>
+        </div>
+
+        <figure id="insp-shot-box" class="render-figure" hidden>
+          <img id="insp-shot-img" alt="Slot preview image" width="384" height="240">
+          <figcaption id="insp-shot-caption" class="muted"></figcaption>
+        </figure>
+
+        <dl id="insp-facts" class="facts-grid"></dl>
+
+        <section id="insp-needs-wrap" class="needs-wrap" hidden>
+          <h3>What the builder needs</h3>
+          <ul id="insp-needs"></ul>
+        </section>
+
+        <div class="inspector-actions">
+          <button type="button" id="focus-in-3d" class="btn btn-secondary" hidden>Focus in street</button>
+          <a id="claim-slot-link" class="btn btn-primary" href="https://loopfunder.com/help-build/orchard-parts" hidden>Open board ticket</a>
+          <button type="button" id="copy-slot-link" class="btn btn-ghost" hidden>Copy link</button>
+          <span id="copy-feedback" class="muted" role="status"></span>
+        </div>
+        <p id="claim-how" class="muted small" hidden>Model in Blender 4 or newer, export with tools/blender/export_part.py, verify with node tools/desk-check/local.mjs, and submit your bundle on the board.</p>
+      </aside>
+    </section>
+
+    <section id="street-media" class="panel" aria-labelledby="media-heading" hidden>
+      <div class="panel-head">
+        <h2 id="media-heading">Blender renders of 103 Orchard Street</h2>
+        <span class="muted small">Rendered headless in Blender from the placed embedded glTF bundles</span>
+      </div>
+      <div class="media-grid">
+        <figure class="render-figure">
+          <img id="world-shot-img" alt="103 Orchard Street full street render" width="1600" height="900">
+          <figcaption class="muted">Full street elevation with placed seed parts (shots/world.jpg)</figcaption>
+        </figure>
+        <figure id="street-clip-wrap" class="render-figure" hidden>
+          <video id="street-clip-video" controls muted loop playsinline width="1280" height="720"></video>
+          <figcaption class="muted">Walk-by camera clip along 103 Orchard Street (shots/street.mp4)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="replay-panel" class="panel" aria-label="Build replay" tabindex="-1" hidden>
+      <div class="panel-head">
+        <h2>Build replay</h2>
+        <button type="button" id="back-to-live" class="btn btn-secondary">Back to live</button>
+      </div>
+      <div class="replay-meta">
+        <time id="replay-date">Ready</time>
+        <span id="replay-tally">0 placed</span>
+        <span id="replay-event" class="muted"></span>
+      </div>
+      <input id="replay-scrubber" type="range" min="0" max="0" value="0" step="1" aria-label="Replay timeline position">
+      <div class="replay-controls">
+        <button type="button" id="replay-play" class="btn btn-primary">Play</button>
+        <label class="speed-label">Speed
+          <select id="replay-speed">
+            <option value="1">1×</option>
+            <option value="4">4×</option>
+            <option value="16">16×</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="credits-heading">
+      <div class="panel-head">
+        <h2 id="credits-heading">Street credits</h2>
+        <span class="muted small">Every accepted part carries its maker's handle on its street plate and here</span>
+      </div>
+      <ul id="credits-list" class="happening-list"></ul>
+    </section>
+
+    <section class="panel" aria-labelledby="happening-heading">
+      <div class="panel-head">
+        <h2 id="happening-heading">Happening now</h2>
+        <span id="activity-mode" class="muted">Connecting to desk activity…</span>
+      </div>
+      <ul id="happening-list" class="happening-list"></ul>
+      <div id="live-announcer" class="sr-only" role="status" aria-live="polite"></div>
+    </section>
+
+    <section id="catalogue" class="catalogue" tabindex="-1" aria-labelledby="catalogue-heading">
+      <div class="panel-head">
+        <h2 id="catalogue-heading">All 30 street slots</h2>
+        <div class="filters" role="group" aria-label="Filter catalogue">
+          <button type="button" data-filter="all" aria-pressed="true">All (30)</button>
+          <button type="button" data-filter="built" aria-pressed="false">Placed</button>
+          <button type="button" data-filter="open" aria-pressed="false">Open</button>
+          <button type="button" data-filter="starter" aria-pressed="false">Starter</button>
+          <button type="button" data-filter="standard" aria-pressed="false">Standard</button>
+          <button type="button" data-filter="showcase" aria-pressed="false">Showcase</button>
+        </div>
+      </div>
+      <div id="catalogue-grid" class="catalogue-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <p>Orchard Street Parts · 103 Orchard Street · Code Apache-2.0 · Parts CC0-1.0 or CC-BY-4.0 · Three.js MIT</p>
+    <nav aria-label="Project documentation">
+      <a href="./docs/FORMAT.md">Bundle format</a>
+      <a href="./docs/QUALITY.md">Quality floor</a>
+      <a href="./CONTRIBUTING.md">Contributing</a>
+    </nav>
+  </footer>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

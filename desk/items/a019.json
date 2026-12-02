@@ -1,0 +1,92 @@
+{
+  "item_id": "a019",
+  "title": "Sheet-Metal Roof Cornice and Modillion Brackets",
+  "brief": "Crowning pressed-zinc roof cornice running across the full 20.34 m Orchard frontage. Carries a sweeping curved cyma crown moulding, recessed coffered soffit panels, end return piers, and fourteen scrolled modillion brackets.\n\nModel this part in Blender 4 or newer in the 103 Orchard Street metre coordinate frame (Y up) so it fits inside X [0.15..20.19], Y [16.05..16.78], Z [0.0225..0.68] m, rests on facade wall plane Z = 0.0225 m, and contacts cornice-brackets-tie within 15 mm. Submit a Rung 1 text bundle inside parts/a019/ containing only part.gltf (embedded glTF 2.0 JSON with base64 data URIs and no external URIs) and part.json (title, one-line note, CC0-1.0 or CC-BY-4.0 licence, tool and version), 2 files and at most 2 MiB total. Verify locally with: node tools/desk-check/local.mjs parts/a019\n\nCredit: your handle appears on this part's plate in the street and in the street's credits list.",
+  "acceptance": "Automatic Rung 1 showcase check: pure-Node bundle gate (only parts/a019/part.gltf and part.json, <= 2 MiB, no external URIs), strict glTF 2.0 JSON (only KHR_texture_transform / KHR_materials_emissive_strength allowed; 0 cameras, lights, skins, animations; 1 scene), 20000 to 60000 unique triangles, fits slot box and rests on facade wall plane Z = 0.0225 m within 15 mm with all sub-parts connected, <= 2% degenerate or duplicate triangles, >= 2 PBR materials, embedded PNG/JPEG textures <= 1024 px, >= 15% visible off-axis normal area and >= 18 distinct face normals, obstacle clearance, and geometric distinctness >= 0.06.",
+  "slot_path": "parts/a019",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 6,
+  "depends_on": [],
+  "spec": {
+    "family": "roof-cornice",
+    "tier": "showcase",
+    "anchor": {
+      "name": "cornice-brackets-tie",
+      "at": [
+        10.17,
+        16.35,
+        0.0225
+      ]
+    },
+    "ground_plane": {
+      "axis": "z",
+      "value": 0.0225,
+      "label": "facade wall plane Z = 0.0225 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        0.15,
+        16.05,
+        0.0225
+      ],
+      "max": [
+        20.19,
+        16.78,
+        0.68
+      ]
+    },
+    "limits": {
+      "min_triangles": 20000,
+      "max_triangles": 60000,
+      "max_vertices": 160000,
+      "min_parts": 8,
+      "min_materials": 2,
+      "min_surface_area_m2": 3,
+      "min_extent_m": [
+        18.5,
+        0.45,
+        0.35
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 18,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.06
+    }
+  },
+  "detail": {
+    "summary": "Crowning pressed-zinc roof cornice running across the full 20.34 m Orchard frontage. Carries a sweeping curved cyma crown moulding, recessed coffered soffit panels, end return piers, and fourteen scrolled modillion brackets.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 55,
+      "model": "heavy",
+      "label": "heavy effort",
+      "why": "Full-width architectural cornice combining continuous curved profiles with repeated sculpted scroll brackets."
+    },
+    "slot_box": {
+      "min": [
+        0.15,
+        16.05,
+        0.0225
+      ],
+      "max": [
+        20.19,
+        16.78,
+        0.68
+      ]
+    },
+    "preview": "thumbs/slot-a019.svg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Slot box in metres (Y up): X [0.15..20.19], Y [16.05..16.78], Z [0.0225..0.68] m.",
+      "Triangle budget (showcase): 20000 to 60000 unique triangles, >= 8 parts, >= 2 PBR materials.",
+      "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+      "Swept curved crown fascia, coffered soffit panels, and at least 12 sculpted scrolled modillion brackets.",
+      "Mounted along Z = 0.0225 m clearing the brick facade plane."
+    ]
+  }
+}

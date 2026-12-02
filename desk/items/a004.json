@@ -1,0 +1,92 @@
+{
+  "item_id": "a004",
+  "title": "Corner Cast-Iron Fire Hydrant",
+  "brief": "Compact cast-iron fire hydrant set back from the Delancey kerb ramp. Distinct bolted base flange, fluted barrel, twin opposed capped hose outlets, front pumper nozzle, and domed operating bonnet.\n\nModel this part in Blender 4 or newer in the 103 Orchard Street metre coordinate frame (Y up) so it fits inside X [18.35..19.15], Y [0.068..1.02], Z [2.25..2.77] m, rests on sidewalk plane Y = 0.07 m, and contacts hydrant-flange-centre within 15 mm. Submit a Rung 1 text bundle inside parts/a004/ containing only part.gltf (embedded glTF 2.0 JSON with base64 data URIs and no external URIs) and part.json (title, one-line note, CC0-1.0 or CC-BY-4.0 licence, tool and version), 2 files and at most 2 MiB total. Verify locally with: node tools/desk-check/local.mjs parts/a004\n\nCredit: your handle appears on this part's plate in the street and in the street's credits list.",
+  "acceptance": "Automatic Rung 1 starter check: pure-Node bundle gate (only parts/a004/part.gltf and part.json, <= 2 MiB, no external URIs), strict glTF 2.0 JSON (only KHR_texture_transform / KHR_materials_emissive_strength allowed; 0 cameras, lights, skins, animations; 1 scene), 1500 to 8000 unique triangles, fits slot box and rests on sidewalk plane Y = 0.07 m within 15 mm with all sub-parts connected, <= 2% degenerate or duplicate triangles, >= 2 PBR materials, embedded PNG/JPEG textures <= 1024 px, >= 15% visible off-axis normal area and >= 18 distinct face normals, obstacle clearance, and geometric distinctness >= 0.04.",
+  "slot_path": "parts/a004",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 1,
+  "depends_on": [],
+  "spec": {
+    "family": "corner-hydrant",
+    "tier": "starter",
+    "anchor": {
+      "name": "hydrant-flange-centre",
+      "at": [
+        18.75,
+        0.07,
+        2.55
+      ]
+    },
+    "ground_plane": {
+      "axis": "y",
+      "value": 0.07,
+      "label": "sidewalk plane Y = 0.07 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        18.35,
+        0.068,
+        2.25
+      ],
+      "max": [
+        19.15,
+        1.02,
+        2.77
+      ]
+    },
+    "limits": {
+      "min_triangles": 1500,
+      "max_triangles": 8000,
+      "max_vertices": 40000,
+      "min_parts": 3,
+      "min_materials": 2,
+      "min_surface_area_m2": 0.45,
+      "min_extent_m": [
+        0.34,
+        0.62,
+        0.24
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 18,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.04
+    }
+  },
+  "detail": {
+    "summary": "Compact cast-iron fire hydrant set back from the Delancey kerb ramp. Distinct bolted base flange, fluted barrel, twin opposed capped hose outlets, front pumper nozzle, and domed operating bonnet.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 15,
+      "model": "light",
+      "label": "light effort",
+      "why": "Compact lathe-turned cast-iron assembly with clean radial bolt and nozzle details."
+    },
+    "slot_box": {
+      "min": [
+        18.35,
+        0.068,
+        2.25
+      ],
+      "max": [
+        19.15,
+        1.02,
+        2.77
+      ]
+    },
+    "preview": "thumbs/slot-a004.svg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Slot box in metres (Y up): X [18.35..19.15], Y [0.068..1.02], Z [2.25..2.77] m.",
+      "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+      "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+      "Bolted foot flange, fluted barrel, shoulder collar, opposed capped nozzles, front pumper outlet, and domed bonnet.",
+      "Seated on the sidewalk at Y = 0.07 m within 15 mm of hydrant-flange-centre."
+    ]
+  }
+}

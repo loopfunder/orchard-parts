@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "catalog": "parts",
+  "index": "parts/index.json",
+  "checker": "street-part.mjs",
+  "stage": "street-part",
+  "registry": "build-parts-index.mjs",
+  "slotKind": "bundle",
+  "probeFile": "part.json",
+  "seedIds": [
+    "a001",
+    "a002",
+    "a003",
+    "a026"
+  ],
+  "specs": true,
+  "pages": [
+    "index.html",
+    "src",
+    "vendor",
+    "parts",
+    "LICENSE",
+    "LICENSE-ASSETS"
+  ]
+}

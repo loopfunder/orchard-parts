@@ -1,0 +1,36 @@
+{
+  "frame": "103 Orchard Street, Manhattan (metres, Y up, X along Orchard 0..20.34, Z outward onto sidewalk 0..3.40)",
+  "source_dimensions": {
+    "frontage_m": 20.34,
+    "roof_height_m": 16.78,
+    "sidewalk_width_m": 3.4,
+    "sidewalk_top_y_m": 0.07
+  },
+  "obstacles": [
+    {
+      "name": "103-orchard-masonry",
+      "min": [0.0, 0.07, -14.75],
+      "max": [20.34, 16.78, 0.0]
+    },
+    {
+      "name": "orchard-brick-relief",
+      "min": [0.0, 3.59, 0.0],
+      "max": [20.34, 16.78, 0.0225]
+    },
+    {
+      "name": "orchard-sidewalk-slab",
+      "min": [-6.8, -0.14, 0.0],
+      "max": [23.74, 0.07, 3.4]
+    },
+    {
+      "name": "delancey-corner-return",
+      "min": [20.34, 0.07, -14.76],
+      "max": [20.84, 16.85, 0.0]
+    },
+    {
+      "name": "road-asphalt",
+      "min": [-10.0, -0.5, 3.4],
+      "max": [30.0, -0.08, 12.0]
+    }
+  ]
+}

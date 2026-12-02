@@ -1,0 +1,92 @@
+{
+  "item_id": "a014",
+  "title": "Paired Diamond-Plate Cellar Hatch",
+  "brief": "Heavy paired steel sidewalk cellar doors seated beside the north stoop. Features a bevelled steel perimeter curb frame, sloped pitched leaves, raised tread ribs, centre weather astragal, and forged barrel hinges.\n\nModel this part in Blender 4 or newer in the 103 Orchard Street metre coordinate frame (Y up) so it fits inside X [1.96..3.66], Y [0.068..0.28], Z [0.45..1.85] m, rests on sidewalk plane Y = 0.07 m, and contacts cellar-frame-tie within 15 mm. Submit a Rung 1 text bundle inside parts/a014/ containing only part.gltf (embedded glTF 2.0 JSON with base64 data URIs and no external URIs) and part.json (title, one-line note, CC0-1.0 or CC-BY-4.0 licence, tool and version), 2 files and at most 2 MiB total. Verify locally with: node tools/desk-check/local.mjs parts/a014\n\nCredit: your handle appears on this part's plate in the street and in the street's credits list.",
+  "acceptance": "Automatic Rung 1 starter check: pure-Node bundle gate (only parts/a014/part.gltf and part.json, <= 2 MiB, no external URIs), strict glTF 2.0 JSON (only KHR_texture_transform / KHR_materials_emissive_strength allowed; 0 cameras, lights, skins, animations; 1 scene), 1500 to 8000 unique triangles, fits slot box and rests on sidewalk plane Y = 0.07 m within 15 mm with all sub-parts connected, <= 2% degenerate or duplicate triangles, >= 2 PBR materials, embedded PNG/JPEG textures <= 1024 px, >= 15% visible off-axis normal area and >= 18 distinct face normals, obstacle clearance, and geometric distinctness >= 0.04.",
+  "slot_path": "parts/a014",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 1,
+  "depends_on": [],
+  "spec": {
+    "family": "cellar-hatch",
+    "tier": "starter",
+    "anchor": {
+      "name": "cellar-frame-tie",
+      "at": [
+        2.8,
+        0.07,
+        1.15
+      ]
+    },
+    "ground_plane": {
+      "axis": "y",
+      "value": 0.07,
+      "label": "sidewalk plane Y = 0.07 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        1.96,
+        0.068,
+        0.45
+      ],
+      "max": [
+        3.66,
+        0.28,
+        1.85
+      ]
+    },
+    "limits": {
+      "min_triangles": 1500,
+      "max_triangles": 8000,
+      "max_vertices": 40000,
+      "min_parts": 3,
+      "min_materials": 2,
+      "min_surface_area_m2": 0.45,
+      "min_extent_m": [
+        1.2,
+        0.06,
+        1.05
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 18,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.04
+    }
+  },
+  "detail": {
+    "summary": "Heavy paired steel sidewalk cellar doors seated beside the north stoop. Features a bevelled steel perimeter curb frame, sloped pitched leaves, raised tread ribs, centre weather astragal, and forged barrel hinges.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 15,
+      "model": "light",
+      "label": "light effort",
+      "why": "Low-profile pitched steel leaves with tubular barrel hinges, lift rings, and bevelled frame."
+    },
+    "slot_box": {
+      "min": [
+        1.96,
+        0.068,
+        0.45
+      ],
+      "max": [
+        3.66,
+        0.28,
+        1.85
+      ]
+    },
+    "preview": "thumbs/slot-a014.svg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Slot box in metres (Y up): X [1.96..3.66], Y [0.068..0.28], Z [0.45..1.85] m.",
+      "Triangle budget (starter): 1500 to 8000 unique triangles, >= 3 parts, >= 2 PBR materials.",
+      "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+      "Bevelled steel kerb frame, paired pitched leaves, centre astragal, barrel hinges, and recessed lift rings.",
+      "Seated on sidewalk at Y = 0.07 m clearing the facade brick plane."
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "item_id": "a003",
+  "title": "Lower Fire-Escape Balcony Bay",
+  "brief": "The signature lower ironwork landing nearest Delancey spanning two upper windows at 103 Orchard. Features bevelled grated bar deck slats, riveted outer channel rim, curved-bracket diagonal wall braces, turned corner newels with spherical finials, and twenty-four collared pickets.\n\nModel this part in Blender 4 or newer in the 103 Orchard Street metre coordinate frame (Y up) so it fits inside X [13.62..17.52], Y [3.35..5.2], Z [0.0225..1.12] m, rests on facade wall plane Z = 0.0225 m, and contacts corner-balcony-wall-tie within 15 mm. Submit a Rung 1 text bundle inside parts/a003/ containing only part.gltf (embedded glTF 2.0 JSON with base64 data URIs and no external URIs) and part.json (title, one-line note, CC0-1.0 or CC-BY-4.0 licence, tool and version), 2 files and at most 2 MiB total. Verify locally with: node tools/desk-check/local.mjs parts/a003\n\nCredit: your handle appears on this part's plate in the street and in the street's credits list.",
+  "acceptance": "Automatic Rung 1 showcase check: pure-Node bundle gate (only parts/a003/part.gltf and part.json, <= 2 MiB, no external URIs), strict glTF 2.0 JSON (only KHR_texture_transform / KHR_materials_emissive_strength allowed; 0 cameras, lights, skins, animations; 1 scene), 20000 to 60000 unique triangles, fits slot box and rests on facade wall plane Z = 0.0225 m within 15 mm with all sub-parts connected, <= 2% degenerate or duplicate triangles, >= 2 PBR materials, embedded PNG/JPEG textures <= 1024 px, >= 15% visible off-axis normal area and >= 18 distinct face normals, obstacle clearance, and geometric distinctness >= 0.06.",
+  "slot_path": "parts/a003",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 6,
+  "depends_on": [],
+  "spec": {
+    "family": "fire-escape-balcony",
+    "tier": "showcase",
+    "anchor": {
+      "name": "corner-balcony-wall-tie",
+      "at": [
+        15.56,
+        4.04,
+        0.0225
+      ]
+    },
+    "ground_plane": {
+      "axis": "z",
+      "value": 0.0225,
+      "label": "facade wall plane Z = 0.0225 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        13.62,
+        3.35,
+        0.0225
+      ],
+      "max": [
+        17.52,
+        5.2,
+        1.12
+      ]
+    },
+    "limits": {
+      "min_triangles": 20000,
+      "max_triangles": 60000,
+      "max_vertices": 160000,
+      "min_parts": 8,
+      "min_materials": 2,
+      "min_surface_area_m2": 3,
+      "min_extent_m": [
+        3.2,
+        1.15,
+        0.78
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 18,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.06
+    }
+  },
+  "detail": {
+    "summary": "The signature lower ironwork landing nearest Delancey spanning two upper windows at 103 Orchard. Features bevelled grated bar deck slats, riveted outer channel rim, curved-bracket diagonal wall braces, turned corner newels with spherical finials, and twenty-four collared pickets.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 55,
+      "model": "heavy",
+      "label": "heavy effort",
+      "why": "Dense open ironwork combining repetitive chamfered grating, curved underside braces, and turned picket balusters."
+    },
+    "slot_box": {
+      "min": [
+        13.62,
+        3.35,
+        0.0225
+      ],
+      "max": [
+        17.52,
+        5.2,
+        1.12
+      ]
+    },
+    "preview": "shots/parts/a003.jpg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Slot box in metres (Y up): X [13.62..17.52], Y [3.35..5.2], Z [0.0225..1.12] m.",
+      "Triangle budget (showcase): 20000 to 60000 unique triangles, >= 8 parts, >= 2 PBR materials.",
+      "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+      "Bevelled deck grating, flanged outer channel rim, bolted diagonal braces, turned newels, and collared picket balustrade.",
+      "Anchored at corner-balcony-wall-tie on Z = 0.0225 m clearing the facade brick plane."
+    ]
+  }
+}

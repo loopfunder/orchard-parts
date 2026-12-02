@@ -1,0 +1,92 @@
+{
+  "item_id": "a024",
+  "title": "Divided Entrance Fanlight Transom",
+  "brief": "Glazed arched fanlight transom spanning above the recessed shop entrance door. Combines a curved radiating muntin web, bevelled transom bar, and recessed painted wood perimeter casing.\n\nModel this part in Blender 4 or newer in the 103 Orchard Street metre coordinate frame (Y up) so it fits inside X [7.2..9], Y [2.66..3.46], Z [0.0225..0.32] m, rests on facade wall plane Z = 0.0225 m, and contacts shop-transom-tie within 15 mm. Submit a Rung 1 text bundle inside parts/a024/ containing only part.gltf (embedded glTF 2.0 JSON with base64 data URIs and no external URIs) and part.json (title, one-line note, CC0-1.0 or CC-BY-4.0 licence, tool and version), 2 files and at most 2 MiB total. Verify locally with: node tools/desk-check/local.mjs parts/a024\n\nCredit: your handle appears on this part's plate in the street and in the street's credits list.",
+  "acceptance": "Automatic Rung 1 standard check: pure-Node bundle gate (only parts/a024/part.gltf and part.json, <= 2 MiB, no external URIs), strict glTF 2.0 JSON (only KHR_texture_transform / KHR_materials_emissive_strength allowed; 0 cameras, lights, skins, animations; 1 scene), 6000 to 25000 unique triangles, fits slot box and rests on facade wall plane Z = 0.0225 m within 15 mm with all sub-parts connected, <= 2% degenerate or duplicate triangles, >= 2 PBR materials, embedded PNG/JPEG textures <= 1024 px, >= 15% visible off-axis normal area and >= 18 distinct face normals, obstacle clearance, and geometric distinctness >= 0.05.",
+  "slot_path": "parts/a024",
+  "slot_kind": "bundle",
+  "check_kind": "auto",
+  "points": 3,
+  "depends_on": [],
+  "spec": {
+    "family": "shop-transom",
+    "tier": "standard",
+    "anchor": {
+      "name": "shop-transom-tie",
+      "at": [
+        8.1,
+        3.05,
+        0.0225
+      ]
+    },
+    "ground_plane": {
+      "axis": "z",
+      "value": 0.0225,
+      "label": "facade wall plane Z = 0.0225 m"
+    },
+    "tolerance_m": 0.015,
+    "envelope": {
+      "min": [
+        7.2,
+        2.66,
+        0.0225
+      ],
+      "max": [
+        9,
+        3.46,
+        0.32
+      ]
+    },
+    "limits": {
+      "min_triangles": 6000,
+      "max_triangles": 25000,
+      "max_vertices": 90000,
+      "min_parts": 5,
+      "min_materials": 2,
+      "min_surface_area_m2": 1.1,
+      "min_extent_m": [
+        1.35,
+        0.55,
+        0.1
+      ],
+      "max_degenerate_ratio": 0.02,
+      "min_off_axis_area_share": 0.15,
+      "min_distinct_normals": 18,
+      "max_texture_dim": 1024,
+      "max_files": 2,
+      "max_bytes": 2097152,
+      "min_distance": 0.05
+    }
+  },
+  "detail": {
+    "summary": "Glazed arched fanlight transom spanning above the recessed shop entrance door. Combines a curved radiating muntin web, bevelled transom bar, and recessed painted wood perimeter casing.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 30,
+      "model": "standard",
+      "label": "standard effort",
+      "why": "Curved radiating fanlight muntins and moulded transom cornice bar."
+    },
+    "slot_box": {
+      "min": [
+        7.2,
+        2.66,
+        0.0225
+      ],
+      "max": [
+        9,
+        3.46,
+        0.32
+      ]
+    },
+    "preview": "thumbs/slot-a024.svg",
+    "needs": [
+      "Blender 4 or newer (export an embedded glTF 2.0 bundle via tools/blender/export_part.py).",
+      "Slot box in metres (Y up): X [7.2..9], Y [2.66..3.46], Z [0.0225..0.32] m.",
+      "Triangle budget (standard): 6000 to 25000 unique triangles, >= 5 parts, >= 2 PBR materials.",
+      "Not-blocky floor: >= 15% visible off-axis area (> 5 deg) and >= 18 face normals.",
+      "Moulded transom sill bar, perimeter casing, arched radiating muntins, and recessed glass lights.",
+      "Mounted flush against Z = 0.0225 m within 15 mm of shop-transom-tie."
+    ]
+  }
+}
