@@ -4,6 +4,7 @@
 // with projected maker plates, draws clickable open-slot outlines, live states, and replay.
 import * as THREE from '../vendor/three.mjs';
 import { loadGltfUrl, parseGlbToThreeGroup, parseGltfJsonToThreeGroup } from './gltf-loader.js';
+import { workMaker, workTitle } from './part-identity.js';
 
 const PRESETS = {
   overview: { label: 'Street overview', target: [10.17, 6.2, 1.2], radius: 26, azimuth: 0.34, polar: 1.28 },
@@ -329,8 +330,8 @@ export function createOrchardViewer(canvas, { onSelectSlot, onCameraMove, onPlat
           builtMeshes.set(item.item_id, model);
           plateAnchors.push({
             itemId: item.item_id,
-            handle: item.builder || '~orchard-seed',
-            title: item.title,
+            handle: workMaker(item),
+            title: workTitle(item),
             pos: new THREE.Vector3(cx, env.max[1] + 0.12, env.max[2] + 0.06),
           });
         } catch {

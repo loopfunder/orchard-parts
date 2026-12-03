@@ -1,5 +1,6 @@
 // Spec 27B deterministic chronological replay engine for Orchard Street Asset Study.
 import { deskUrl, PROJECT_SLUG } from './activity.js';
+import { matchesPublishedMaker, workMaker, workTitle } from './part-identity.js';
 
 export async function readTimeline(get = fetch) {
   try {
@@ -28,7 +29,9 @@ export function makeReplay(items, history) {
   for (const [idx, row] of (history ?? []).entries()) {
     if (typeof row?.item_id !== 'string' || !Number.isFinite(Date.parse(row.accepted_at))) continue;
     const removed = Number.isFinite(Date.parse(row.removed_at));
-    push(row.item_id, row.accepted_at, false, row.handle, idx, row.title, removed);
+    const item = byId.get(row.item_id);
+    const published = !removed && matchesPublishedMaker(item, row.handle);
+    push(row.item_id, row.accepted_at, false, published ? workMaker(item) : row.handle, idx, published ? workTitle(item) : row.title, removed);
     if (removed) push(row.item_id, row.removed_at, true, row.handle, idx, row.title, true);
     else covered.add(row.item_id);
   }
@@ -36,7 +39,7 @@ export function makeReplay(items, history) {
   for (const id of built) {
     if (!covered.has(id)) {
       const item = byId.get(id);
-      push(id, item.arrivedAt, false, item.builder, 'published', item.title, false);
+      push(id, item.arrivedAt, false, workMaker(item), 'published', workTitle(item));
     }
   }
 

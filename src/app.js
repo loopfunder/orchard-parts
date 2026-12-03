@@ -2,6 +2,7 @@
 // TextContent-only DOM updates, relative URLs, Walk/Orbit modes,
 // 3D maker plates, street credits table, open-slot board links, live activity, and replay.
 import { claimUrl, relativeTime, slotLabel, watchActivity } from './activity.js';
+import { matchesPublishedMaker, workMaker, workTitle } from './part-identity.js';
 import { createPresenceController } from './presence.js';
 import { makeReplay, readTimeline, replayFrame } from './replay.js';
 import { createOrchardViewer } from './viewer3d.js';
@@ -30,6 +31,7 @@ const els = {
   clearPreview: document.getElementById('clear-preview'),
   inspKicker: document.getElementById('insp-kicker'),
   inspTitle: document.getElementById('insp-title'),
+  inspCommission: document.getElementById('insp-commission'),
   inspSummary: document.getElementById('insp-summary'),
   inspShotBox: document.getElementById('insp-shot-box'),
   inspShotImg: document.getElementById('insp-shot-img'),
@@ -94,8 +96,11 @@ function renderInspector(item) {
   selectedItem = item;
   if (!item) return;
 
+  const title = workTitle(item);
   els.inspKicker.textContent = `${item.item_id.toUpperCase()} · ${item.detail.tier.toUpperCase()} · ${item.built ? 'PLACED PART' : 'OPEN SLOT'}`;
-  els.inspTitle.textContent = item.title;
+  els.inspTitle.textContent = title;
+  els.inspCommission.hidden = title === item.title;
+  els.inspCommission.textContent = els.inspCommission.hidden ? '' : `Commission · ${item.title}`;
   els.inspSummary.textContent = item.detail.summary;
 
   els.inspFacts.replaceChildren();
@@ -105,21 +110,22 @@ function renderInspector(item) {
   addFact(els.inspFacts, 'Effort', `${item.detail.effort.minutes} min · ${effortText(item.detail.effort)} · ${item.points} pt`);
   addFact(els.inspFacts, 'Triangle range', `${item.spec.limits.min_triangles} to ${item.spec.limits.max_triangles} triangles`);
 
+  if (item.built) addFact(els.inspFacts, 'Maker plate', workMaker(item));
   if (item.built && item.geometry && item.part) {
-    addFact(els.inspFacts, 'Maker plate', item.builder || '~orchard-seed');
     addFact(els.inspFacts, 'Geometry', `${item.geometry.triangles} tris · ${item.geometry.parts} parts · ${item.geometry.materials} PBR mats`);
     addFact(els.inspFacts, 'Not-blocky', `${(item.geometry.off_axis_area_share * 100).toFixed(1)}% off-axis area · ${item.geometry.distinct_normals} face normals`);
     addFact(els.inspFacts, 'Bundle', `${(item.part.total_bytes / 1024).toFixed(1)} KiB · ${item.part.licence} · ${item.part.tool} ${item.part.tool_version}`);
     addFact(els.inspFacts, 'Note', item.part.note);
-  } else {
+  } else if (!item.built) {
     addFact(els.inspFacts, 'Credit', 'Your handle on this part plate in the street and in the street credits list');
   }
 
   els.inspShotBox.hidden = false;
   els.inspShotImg.src = `./${item.detail.preview}`;
-  els.inspShotImg.alt = item.built ? `${item.title} Blender studio render` : `${item.title} slot blueprint`;
+  const previewType = item.built ? (item.shotUrl ? 'studio render' : 'part preview') : 'slot blueprint';
+  els.inspShotImg.alt = `${title} ${previewType}`;
   els.inspShotCaption.textContent = item.built
-    ? `${item.item_id.toUpperCase()} · ${item.title} · placed by ${item.builder || '~orchard-seed'}`
+    ? `${item.item_id.toUpperCase()} · ${title} · ${item.builder ? `placed by ${workMaker(item)}` : workMaker(item)}`
     : `${item.item_id.toUpperCase()} · open ${item.detail.tier} slot on 103 Orchard Street`;
 
   els.inspNeeds.replaceChildren();
@@ -152,9 +158,9 @@ function renderCredits() {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'credit-chip';
-    btn.textContent = `${item.item_id.toUpperCase()} · ${item.title} — ${item.builder} (${item.geometry?.triangles ?? 0} tris, ${item.part?.licence ?? 'CC-BY-4.0'})`;
+    btn.textContent = `${item.item_id.toUpperCase()} · ${workTitle(item)} — ${workMaker(item)} (${item.geometry?.triangles ?? 0} tris, ${item.part?.licence ?? 'CC-BY-4.0'})`;
     btn.addEventListener('click', () => {
-      selectSlot(item.item_id, true);
+      selectSlot(item.item_id);
       reveal(els.canvas);
     });
     li.append(btn);
@@ -174,7 +180,7 @@ function updateMakerPlates(projected) {
       btn.dataset.itemId = p.itemId;
       btn.textContent = `${p.itemId.toUpperCase()} · ${p.handle}`;
       btn.title = `${p.title} by ${p.handle}`;
-      btn.addEventListener('click', () => selectSlot(p.itemId, true));
+      btn.addEventListener('click', () => selectSlot(p.itemId));
       plateButtons.set(p.itemId, btn);
       els.plateLayer.append(btn);
     }
@@ -184,6 +190,14 @@ function updateMakerPlates(projected) {
   }
   for (const [id, btn] of plateButtons) {
     if (!seen.has(id)) btn.hidden = true;
+  }
+}
+
+function updateCatalogueLiveBadges() {
+  for (const card of els.catalogueGrid.querySelectorAll('.card')) {
+    const badge = card.querySelector('.badge-live');
+    badge.textContent = slotLabel(latestActivity?.live?.get(card.dataset.itemId));
+    badge.hidden = !badge.textContent;
   }
 }
 
@@ -198,6 +212,7 @@ function renderCatalogue() {
   });
 
   for (const item of filtered) {
+    const title = workTitle(item);
     const card = document.createElement('article');
     card.className = 'card';
     card.dataset.itemId = item.item_id;
@@ -213,7 +228,7 @@ function renderCatalogue() {
     img.width = 240;
     img.height = 150;
     img.src = `./${item.detail.preview}`;
-    img.alt = item.title;
+    img.alt = title;
 
     const body = document.createElement('div');
     body.className = 'card-body';
@@ -231,28 +246,24 @@ function renderCatalogue() {
     bTier.textContent = item.detail.tier;
     badges.append(bTier);
 
-    const liveRow = latestActivity?.live?.get(item.item_id);
-    if (liveRow) {
-      const bLive = document.createElement('span');
-      bLive.className = 'badge badge-live';
-      bLive.textContent = slotLabel(liveRow);
-      badges.append(bLive);
-    }
+    const bLive = document.createElement('span');
+    bLive.className = 'badge badge-live';
+    badges.append(bLive);
 
     const h3 = document.createElement('h3');
     h3.className = 'card-title';
-    h3.textContent = `${item.item_id.toUpperCase()} · ${item.title}`;
+    h3.textContent = `${item.item_id.toUpperCase()} · ${title}`;
 
     const desc = document.createElement('p');
     desc.className = 'card-desc';
-    desc.textContent = item.built && item.geometry
-      ? `${item.geometry.triangles} tris · ${item.builder} · ${(item.part.total_bytes / 1024).toFixed(0)} KiB`
+    desc.textContent = item.built
+      ? [workMaker(item), item.geometry && `${item.geometry.triangles} tris`, item.part && `${(item.part.total_bytes / 1024).toFixed(0)} KiB`].filter(Boolean).join(' · ')
       : `${item.detail.effort.minutes} min · ${effortText(item.detail.effort)} · ${item.points} pt`;
 
     body.append(badges, h3, desc);
     mainBtn.append(img, body);
     mainBtn.addEventListener('click', () => {
-      selectSlot(item.item_id, true);
+      selectSlot(item.item_id);
       if (stackedLayout.matches) reveal(els.inspTitle);
     });
     card.append(mainBtn);
@@ -270,19 +281,34 @@ function renderCatalogue() {
 
     els.catalogueGrid.append(card);
   }
+  updateCatalogueLiveBadges();
 }
 
-function selectSlot(itemId, moveCamera = true) {
+function focusSlot(item) {
+  if (!viewer) return;
+  viewer.focusItem(item.item_id);
+  els.cameraLabel.textContent = workTitle(item);
+  for (const button of document.querySelectorAll('[data-view]')) {
+    button.setAttribute('aria-pressed', 'false');
+  }
+}
+
+function selectSlot(itemId) {
   const item = catalogue?.items.find((i) => i.item_id === itemId);
   if (!item) return;
   renderInspector(item);
-  if (moveCamera && viewer) {
-    viewer.focusItem(itemId);
-    els.cameraLabel.textContent = item.title;
-  }
+  focusSlot(item);
   if (window.location.hash !== `#${itemId}`) {
-    history.replaceState(null, '', `#${itemId}`);
+    history.pushState(null, '', `#${itemId}`);
   }
+}
+
+function syncSelectionFromHash() {
+  const id = window.location.hash.slice(1);
+  const linked = catalogue.items.find((item) => item.item_id === id);
+  renderInspector(linked ?? catalogue.items.find((item) => item.built) ?? catalogue.items[0]);
+  if (linked) focusSlot(linked);
+  else setCameraPreset('overview');
 }
 
 function renderHappening(state, offline = false) {
@@ -299,12 +325,15 @@ function renderHappening(state, offline = false) {
   }
   if (state?.recent?.length) {
     for (const ev of state.recent.slice(0, 6)) {
-      rows.push(`${ev.item_id.toUpperCase()} · ${ev.kind} by ${ev.handle || 'contributor'} (${relativeTime(ev.at)})`);
+      const item = catalogue?.items.find((entry) => entry.item_id === ev.item_id);
+      const published = state.accepted.get(ev.item_id) === ev && matchesPublishedMaker(item, ev.handle);
+      const event = published ? `${workTitle(item)} accepted by ${workMaker(item)}` : `${ev.kind} by ${ev.handle || 'contributor'}`;
+      rows.push(`${ev.item_id.toUpperCase()} · ${event} (${relativeTime(ev.at)})`);
     }
   }
   if (rows.length === 0 && catalogue) {
     for (const built of catalogue.items.filter((i) => i.built)) {
-      rows.push(`${built.item_id.toUpperCase()} · ${built.title} placed by ${built.builder}`);
+      rows.push(`${built.item_id.toUpperCase()} · ${workTitle(built)} placed by ${workMaker(built)}`);
     }
   }
   for (const text of rows) {
@@ -323,7 +352,9 @@ function updateReplayUI(step) {
   viewer?.applyReplayVisible(frame.ids);
   els.replayTally.textContent = `${frame.ids.size} placed`;
   els.replayDate.textContent = frame.event?.at ? new Date(frame.event.at).toISOString().slice(0, 16).replace('T', ' ') : 'Empty street';
-  els.replayEvent.textContent = frame.event ? `${frame.event.id.toUpperCase()} · ${frame.event.title}` : 'Start of build';
+  els.replayEvent.textContent = frame.event
+    ? [frame.event.id.toUpperCase(), frame.event.title, frame.event.handle].filter(Boolean).join(' · ')
+    : 'Start of build';
 }
 
 function stopReplayTimer() {
@@ -354,6 +385,17 @@ function setNavMode(mode) {
   els.modeWalk.setAttribute('aria-pressed', String(isWalk));
   els.walkControls.hidden = !isWalk;
   els.cameraLabel.textContent = isWalk ? 'Sidewalk walk (WASD or arrows)' : 'Street overview';
+}
+
+function setCameraPreset(name) {
+  if (!viewer) return;
+  els.modeOrbit.setAttribute('aria-pressed', 'true');
+  els.modeWalk.setAttribute('aria-pressed', 'false');
+  els.walkControls.hidden = true;
+  els.cameraLabel.textContent = viewer.setPreset(name);
+  for (const button of document.querySelectorAll('[data-view]')) {
+    button.setAttribute('aria-pressed', String(button.dataset.view === name));
+  }
 }
 
 async function boot() {
@@ -398,7 +440,7 @@ async function boot() {
   try {
     viewer = createOrchardViewer(els.canvas, {
       reducedMotion,
-      onSelectSlot: (id) => selectSlot(id, true),
+      onSelectSlot: selectSlot,
       onCameraMove: (pt) => presence.move(pt),
       onPlatesUpdate: updateMakerPlates,
     });
@@ -414,9 +456,8 @@ async function boot() {
   renderCredits();
   renderHappening(null, true);
 
-  const initialHash = window.location.hash.replace(/^#/, '');
-  const initialItem = catalogue.items.find((i) => i.item_id === initialHash) || catalogue.items.find((i) => i.built) || catalogue.items[0];
-  if (initialItem) renderInspector(initialItem);
+  syncSelectionFromHash();
+  window.addEventListener('hashchange', syncSelectionFromHash);
 
   els.modeOrbit.disabled = !viewer;
   els.modeWalk.disabled = !viewer;
@@ -432,17 +473,7 @@ async function boot() {
 
   for (const btn of document.querySelectorAll('[data-view]')) {
     btn.disabled = !viewer;
-    btn.addEventListener('click', () => {
-      if (!viewer) return;
-      els.modeOrbit.setAttribute('aria-pressed', 'true');
-      els.modeWalk.setAttribute('aria-pressed', 'false');
-      els.walkControls.hidden = true;
-      const label = viewer.setPreset(btn.dataset.view);
-      els.cameraLabel.textContent = label;
-      for (const b of document.querySelectorAll('[data-view]')) {
-        b.setAttribute('aria-pressed', String(b === btn));
-      }
-    });
+    btn.addEventListener('click', () => setCameraPreset(btn.dataset.view));
   }
   for (const btn of document.querySelectorAll('[data-zoom]')) {
     btn.disabled = !viewer;
@@ -462,8 +493,7 @@ async function boot() {
 
   els.focusIn3d.addEventListener('click', () => {
     if (selectedItem && viewer) {
-      viewer.focusItem(selectedItem.item_id);
-      els.cameraLabel.textContent = selectedItem.title;
+      focusSlot(selectedItem);
       if (stackedLayout.matches) reveal(els.canvas);
     }
   });
@@ -549,7 +579,7 @@ async function boot() {
       latestActivity = state;
       viewer?.applyLiveStates(state.live);
       renderHappening(state, false);
-      renderCatalogue();
+      updateCatalogueLiveBadges();
     },
     onOffline() {
       renderHappening(latestActivity, true);
