@@ -20,7 +20,7 @@
   
   <g aria-label="Expected slot silhouette">
     <rect x="114" y="22" width="116" height="92" rx="4" fill="#f3efe7" stroke="#c9bfb0" stroke-width="1"/>
-    <rect x="138" y="38" width="68" height="62" rx="4" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 2"/><circle cx="172" cy="69" r="12" fill="none" stroke="#475569" stroke-width="1.2"/>
+    <rect x="164" y="54" width="16" height="44" rx="3" fill="none" stroke="#8a2c24" stroke-width="1.6" stroke-dasharray="4 2"/><path d="M164 68 L142 54 M180 68 L202 54" stroke="#8a2c24" stroke-width="2.4"/><circle cx="140" cy="52" r="7" fill="none" stroke="#8a2c24" stroke-width="1.4"/><circle cx="204" cy="52" r="7" fill="none" stroke="#8a2c24" stroke-width="1.4"/>
   </g>
   <text x="10" y="136" font-family="ui-monospace,SFMono-Regular,monospace" font-size="8.2" fill="#4f463d">Open · 15 min · light effort</text>
 </svg>
